@@ -1,0 +1,4538 @@
+[
+  {
+    "sku": "CFFCBR2ACWH",
+    "brandSku": "F0110/101A",
+    "description": "Fanco Breeze AC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR2ACWHN",
+    "brandSku": "F0110/121A",
+    "description": "Fanco Breeze AC - 48'' (122cm) - White (M) - Beechwood (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR2ACLWH",
+    "brandSku": "F0111/101A",
+    "description": "Fanco Breeze AC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR2ACLWHN",
+    "brandSku": "F0111/121A",
+    "description": "Fanco Breeze AC - 48'' (122cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR22ACWH",
+    "brandSku": "F0110/101B",
+    "description": "Fanco Breeze v2 AC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR22ACWHN",
+    "brandSku": "F0110/121B",
+    "description": "Fanco Breeze v2 AC - 48'' (122cm) - White (M) - Beechwood (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR22ACLWH",
+    "brandSku": "F0111/101B",
+    "description": "Fanco Breeze v2 AC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR22ACLWHN",
+    "brandSku": "F0111/121B",
+    "description": "Fanco Breeze v2 AC - 48'' (122cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR32ACWH",
+    "brandSku": "F0110/101C",
+    "description": "Fanco Breeze v3 AC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4.2",
+    "fileName": "fanco-breeze-ac-manual-v4.2.pdf"
+  },
+  {
+    "sku": "CFFCBR32ACWHN",
+    "brandSku": "F0110/121C",
+    "description": "Fanco Breeze v3 AC - 48'' (122cm) - White (M) - Beechwood (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4.2",
+    "fileName": "fanco-breeze-ac-manual-v4.2.pdf"
+  },
+  {
+    "sku": "CFFCBR32ACLWH",
+    "brandSku": "F0111/101C",
+    "description": "Fanco Breeze v3 AC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4.2",
+    "fileName": "fanco-breeze-ac-manual-v4.2.pdf"
+  },
+  {
+    "sku": "CFFCBR32ACLWHN",
+    "brandSku": "F0111/121C",
+    "description": "Fanco Breeze v3 AC - 48'' (122cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4.2",
+    "fileName": "fanco-breeze-ac-manual-v4.2.pdf"
+  },
+  {
+    "sku": "CFFCBR3ACBL",
+    "brandSku": "F0100/202A",
+    "description": "Fanco Breeze AC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR3ACBLK",
+    "brandSku": "F0100/205A",
+    "description": "Fanco Breeze AC - 52'' (132cm) - Black (M) - Koa (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR3ACWH",
+    "brandSku": "F0100/101A",
+    "description": "Fanco Breeze AC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR3ACWHN",
+    "brandSku": "F0100/121A",
+    "description": "Fanco Breeze AC - 52'' (132cm) - White (M) - Beechwood (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR3ACLBL",
+    "brandSku": "F0101/202A",
+    "description": "Fanco Breeze AC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR3ACLBLK",
+    "brandSku": "F0101/205A",
+    "description": "Fanco Breeze AC - 52'' (132cm) - Black (M) - Koa (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR3ACLWH",
+    "brandSku": "F0101/101A",
+    "description": "Fanco Breeze AC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR3ACLWHN",
+    "brandSku": "F0101/121A",
+    "description": "Fanco Breeze AC - 52'' (132cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR23ACBL",
+    "brandSku": "F0100/202B",
+    "description": "Fanco Breeze v2 AC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR23ACBLK",
+    "brandSku": "F0100/205B",
+    "description": "Fanco Breeze v2 AC - 52'' (132cm) - Black (M) - Koa (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR23ACWH",
+    "brandSku": "F0100/101B",
+    "description": "Fanco Breeze v2 AC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR23ACWHN",
+    "brandSku": "F0100/121B",
+    "description": "Fanco Breeze v2 AC - 52'' (132cm) - White (M) - Beechwood (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR23ACLBL",
+    "brandSku": "F0101/202B",
+    "description": "Fanco Breeze v2 AC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR23ACLBLK",
+    "brandSku": "F0101/205B",
+    "description": "Fanco Breeze v2 AC - 52'' (132cm) - Black (M) - Koa (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR23ACLWH",
+    "brandSku": "F0101/101B",
+    "description": "Fanco Breeze v2 AC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR23ACLWHN",
+    "brandSku": "F0101/121B",
+    "description": "Fanco Breeze v2 AC - 52'' (132cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4",
+    "fileName": "fanco-breeze-ac-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCBR33ACBL",
+    "brandSku": "F0100/202C",
+    "description": "Fanco Breeze v3 AC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4.2",
+    "fileName": "fanco-breeze-ac-manual-v4.2.pdf"
+  },
+  {
+    "sku": "CFFCBR33ACBLK",
+    "brandSku": "F0100/205C",
+    "description": "Fanco Breeze v3 AC - 52'' (132cm) - Black (M) - Koa (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4.2",
+    "fileName": "fanco-breeze-ac-manual-v4.2.pdf"
+  },
+  {
+    "sku": "CFFCBR33ACWH",
+    "brandSku": "F0100/101C",
+    "description": "Fanco Breeze v3 AC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4.2",
+    "fileName": "fanco-breeze-ac-manual-v4.2.pdf"
+  },
+  {
+    "sku": "CFFCBR33ACWHN",
+    "brandSku": "F0100/121C",
+    "description": "Fanco Breeze v3 AC - 52'' (132cm) - White (M) - Beechwood (B)",
+    "family": "Breeze AC",
+    "manualVersion": "4.2",
+    "fileName": "fanco-breeze-ac-manual-v4.2.pdf"
+  },
+  {
+    "sku": "CFFCBR33ACLBL",
+    "brandSku": "F0101/202C",
+    "description": "Fanco Breeze v3 AC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4.2",
+    "fileName": "fanco-breeze-ac-manual-v4.2.pdf"
+  },
+  {
+    "sku": "CFFCBR33ACLBLK",
+    "brandSku": "F0101/205C",
+    "description": "Fanco Breeze v3 AC - 52'' (132cm) - Black (M) - Koa (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4.2",
+    "fileName": "fanco-breeze-ac-manual-v4.2.pdf"
+  },
+  {
+    "sku": "CFFCBR33ACLWH",
+    "brandSku": "F0101/101C",
+    "description": "Fanco Breeze v3 AC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4.2",
+    "fileName": "fanco-breeze-ac-manual-v4.2.pdf"
+  },
+  {
+    "sku": "CFFCBR33ACLWHN",
+    "brandSku": "F0101/121C",
+    "description": "Fanco Breeze v3 AC - 52'' (132cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Breeze AC",
+    "manualVersion": "4.2",
+    "fileName": "fanco-breeze-ac-manual-v4.2.pdf"
+  },
+  {
+    "sku": "CFFCES32WHWC",
+    "brandSku": "F1110/101A",
+    "description": "Fanco Eco Silent DC - 48'' (122cm) - White (M) - White (B) - WC",
+    "family": "Eco Silent DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCES32WH",
+    "brandSku": "F1100/101A",
+    "description": "Fanco Eco Silent DC - 48'' (122cm) - White (M) - White (B) - R",
+    "family": "Eco Silent DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCES42WH",
+    "brandSku": "F1100/101B",
+    "description": "Fanco Eco Silent DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Eco Silent DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCES32LWH",
+    "brandSku": "F1101/101A",
+    "description": "Fanco Eco Silent DC - 48'' (122cm) - White (M) - White (B) - CCT LED - R",
+    "family": "Eco Silent DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCES42LWH",
+    "brandSku": "F1101/101B",
+    "description": "Fanco Eco Silent DC - 48'' (122cm) - White (M) - White (B) - Stepless CCT LED",
+    "family": "Eco Silent DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCES52WH",
+    "brandSku": "F1100/101C",
+    "description": "Fanco Eco Silent Pro DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES52LWH",
+    "brandSku": "F1101/101C",
+    "description": "Fanco Eco Silent Pro DC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES62WH",
+    "brandSku": "F1100/101D",
+    "description": "Fanco Eco Silent Pro v2 DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES62LWH",
+    "brandSku": "F1101/101D",
+    "description": "Fanco Eco Silent Pro v2 DC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES33WHWC",
+    "brandSku": "F1130/101A",
+    "description": "Fanco Eco Silent DC - 52'' (132cm) - White (M) - White (B) - WC",
+    "family": "Eco Silent DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCES33WH",
+    "brandSku": "F1120/101A",
+    "description": "Fanco Eco Silent DC - 52'' (132cm) - White (M) - White (B) - R",
+    "family": "Eco Silent DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCES43WH",
+    "brandSku": "F1120/101B",
+    "description": "Fanco Eco Silent DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Eco Silent DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCES33LWH",
+    "brandSku": "F1121/101A",
+    "description": "Fanco Eco Silent DC - 52'' (132cm) - White (M) - White (B) - CCT LED - R",
+    "family": "Eco Silent DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCES43LWH",
+    "brandSku": "F1121/101B",
+    "description": "Fanco Eco Silent DC - 52'' (132cm) - White (M) - White (B) - Stepless CCT LED",
+    "family": "Eco Silent DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCES53BL",
+    "brandSku": "F1120/202C",
+    "description": "Fanco Eco Silent Pro DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES53WH",
+    "brandSku": "F1120/101C",
+    "description": "Fanco Eco Silent Pro DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES53LBL",
+    "brandSku": "F1121/202C",
+    "description": "Fanco Eco Silent Pro DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES53LWH",
+    "brandSku": "F1121/101C",
+    "description": "Fanco Eco Silent Pro DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES63BL",
+    "brandSku": "F1120/202D",
+    "description": "Fanco Eco Silent Pro v2 DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES63WH",
+    "brandSku": "F1120/101D",
+    "description": "Fanco Eco Silent Pro v2 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES63LBL",
+    "brandSku": "F1121/202D",
+    "description": "Fanco Eco Silent Pro v2 DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES63LWH",
+    "brandSku": "F1121/101D",
+    "description": "Fanco Eco Silent Pro v2 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES54BL",
+    "brandSku": "F1140/202C",
+    "description": "Fanco Eco Silent Pro DC - 56'' (142cm) - Black (M) - Black (B)",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES54WH",
+    "brandSku": "F1140/101C",
+    "description": "Fanco Eco Silent Pro DC - 56'' (142cm) - White (M) - White (B)",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES54LBL",
+    "brandSku": "F1141/202C",
+    "description": "Fanco Eco Silent Pro DC - 56'' (142cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES54LWH",
+    "brandSku": "F1141/101C",
+    "description": "Fanco Eco Silent Pro DC - 56'' (142cm) - White (M) - White (B) - CCT LED",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES64BL",
+    "brandSku": "F1140/202D",
+    "description": "Fanco Eco Silent Pro v2 DC - 56'' (142cm) - Black (M) - Black (B)",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES64WH",
+    "brandSku": "F1140/101D",
+    "description": "Fanco Eco Silent Pro v2 DC - 56'' (142cm) - White (M) - White (B)",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES64LBL",
+    "brandSku": "F1141/202D",
+    "description": "Fanco Eco Silent Pro v2 DC - 56'' (142cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCES64LWH",
+    "brandSku": "F1141/101D",
+    "description": "Fanco Eco Silent Pro v2 DC - 56'' (142cm) - White (M) - White (B) - CCT LED",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCES52WH-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Eco Silent Pro DC - 48'' (122cm) - White (M) - White (B) - SMART Module",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCES52LWH-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Eco Silent Pro DC - 48'' (122cm) - White (M) - White (B) - CCT LED - SMART Module",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCES53BL-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Eco Silent Pro DC - 52'' (132cm) - Black (M) - Black (B) - SMART Module",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCES53WH-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Eco Silent Pro DC - 52'' (132cm) - White (M) - White (B) - SMART Module",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCES53LBL-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Eco Silent Pro DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED - SMART Module",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCES53LWH-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Eco Silent Pro DC - 52'' (132cm) - White (M) - White (B) - CCT LED - SMART Module",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCES54BL-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Eco Silent Pro DC - 56'' (142cm) - Black (M) - Black (B) - SMART Module",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCES54WH-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Eco Silent Pro DC - 56'' (142cm) - White (M) - White (B) - SMART Module",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCES54LBL-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Eco Silent Pro DC - 56'' (142cm) - Black (M) - Black (B) - CCT LED - SMART Module",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCES54LWH-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Eco Silent Pro DC - 56'' (142cm) - White (M) - White (B) - CCT LED - SMART Module",
+    "family": "Eco Silent DC",
+    "manualVersion": "3",
+    "fileName": "fanco-eco-silent-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCES42WH-WC",
+    "brandSku": "KF1110/101B",
+    "description": "Fanco Eco Silent DC - 48'' (122cm) - White (M) - White (B) - Remote & Wall Control",
+    "family": "Eco Silent DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCES43WH-WC",
+    "brandSku": "KF1130/101B",
+    "description": "Fanco Eco Silent DC - 52'' (132cm) - White (M) - White (B) - Remote & Wall Control",
+    "family": "Eco Silent DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD3BLWABS",
+    "brandSku": "F1210/202A",
+    "description": "Fanco Eco Silent Deluxe DC - 52'' (132cm) - Black (M) - Black (B) - WC",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD3BLSMRABS",
+    "brandSku": "F1200/202A",
+    "description": "Fanco Eco Silent Deluxe DC - 52'' (132cm) - Black (M) - Black (B) - SR",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD23BL",
+    "brandSku": "F1200/202B",
+    "description": "Fanco Eco Silent Deluxe 2.1 DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD3LBLSMRABS",
+    "brandSku": "F1201/202A",
+    "description": "Fanco Eco Silent Deluxe DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED - SR",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD23LBLSMRABS",
+    "brandSku": "F1201/202B",
+    "description": "Fanco Eco Silent Deluxe 2.1 DC - 52'' (132cm) - Black (M) - Black (B) - Stepless CCT LED",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD3WHWABS",
+    "brandSku": "F1210/101A",
+    "description": "Fanco Eco Silent Deluxe DC - 52'' (132cm) - White (M) - White (B) - WC",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD3WHSMRABS",
+    "brandSku": "F1200/101A",
+    "description": "Fanco Eco Silent Deluxe DC - 52'' (132cm) - White (M) - White (B) - SR",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD23WH",
+    "brandSku": "F1200/101B",
+    "description": "Fanco Eco Silent Deluxe 2.1 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD3LWHSMRABS",
+    "brandSku": "F1201/101A",
+    "description": "Fanco Eco Silent Deluxe DC - 52'' (132cm) - White (M) - White (B) - CCT LED - SR",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD23LWHSMRABS",
+    "brandSku": "F1201/101B",
+    "description": "Fanco Eco Silent Deluxe 2.1 DC - 52'' (132cm) - White (M) - White (B) - Stepless CCT LED",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD4BLWABS",
+    "brandSku": "F1230/202A",
+    "description": "Fanco Eco Silent Deluxe DC - 56'' (142cm) - Black (M) - Black (B) - WC",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD4BLSMRABS",
+    "brandSku": "F1220/202A",
+    "description": "Fanco Eco Silent Deluxe DC - 56'' (142cm) - Black (M) - Black (B) - SR",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD24BL",
+    "brandSku": "F1220/202B",
+    "description": "Fanco Eco Silent Deluxe 2.1 DC - 56'' (142cm) - Black (M) - Black (B)",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD4LBLSMRABS",
+    "brandSku": "F1221/202A",
+    "description": "Fanco Eco Silent Deluxe DC - 56'' (142cm) - Black (M) - Black (B) - CCT LED - SR",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD24LBLSMRABS",
+    "brandSku": "F1221/202B",
+    "description": "Fanco Eco Silent Deluxe 2.1 DC - 56'' (142cm) - Black (M) - Black (B) - Stepless CCT LED",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD4WHWABS",
+    "brandSku": "F1230/101A",
+    "description": "Fanco Eco Silent Deluxe DC - 56'' (142cm) - White (M) - White (B) - WC",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD4WHSMRABS",
+    "brandSku": "F1220/101A",
+    "description": "Fanco Eco Silent Deluxe DC - 56'' (142cm) - White (M) - White (B) - SR",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD24WH",
+    "brandSku": "F1220/101B",
+    "description": "Fanco Eco Silent Deluxe 2.1 DC - 56'' (142cm) - White (M) - White (B)",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD4LWHSMRABS",
+    "brandSku": "F1221/101A",
+    "description": "Fanco Eco Silent Deluxe DC - 56'' (142cm) - White (M) - White (B) - CCT LED - SR",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCESD24LWHSMRABS",
+    "brandSku": "F1221/101B",
+    "description": "Fanco Eco Silent Deluxe 2.1 DC - 56'' (142cm) - White (M) - White (B) - Stepless CCT LED",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCESD23BL-WC",
+    "brandSku": "KF1210/202B",
+    "description": "Fanco Eco Silent Deluxe 2.1 DC - 52'' (132cm) - Black (M) - Black (B) - Remote & Wall Control",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCESD23WH-WC",
+    "brandSku": "KF1210/101B",
+    "description": "Fanco Eco Silent Deluxe 2.1 DC - 52'' (132cm) - White (M) - White (B) - Remote & Wall Control",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCESD24BL-WC",
+    "brandSku": "KF1230/202B",
+    "description": "Fanco Eco Silent Deluxe 2.1 DC - 56'' (142cm) - Black (M) - Black (B) - Remote & Wall Control",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCESD24WH-WC",
+    "brandSku": "KF1230/101B",
+    "description": "Fanco Eco Silent Deluxe 2.1 DC - 56'' (142cm) - White (M) - White (B) - Remote & Wall Control",
+    "family": "Eco Silent Deluxe DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-eco-silent-deluxe-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ23BLW",
+    "brandSku": "F3010/202A",
+    "description": "Fanco Horizon 2.0 DC - 52'' (132cm) - Black (M) - Black (B) - WC",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ23BLSMR",
+    "brandSku": "F3000/202A",
+    "description": "Fanco Horizon 2.0 DC - 52'' (132cm) - Black (M) - Black (B) - SR",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ23BRSMR",
+    "brandSku": "F3000/303A",
+    "description": "Fanco Horizon 2.0 DC - 52'' (132cm) - Bronze (M) - Bronze (B) - SR",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ23BRW",
+    "brandSku": "F3010/303A",
+    "description": "Fanco Horizon 2.0 DC - 52'' (132cm) - Bronze (M) - Bronze (B) - WC",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ23WHW",
+    "brandSku": "F3010/101A",
+    "description": "Fanco Horizon 2.0 DC - 52'' (132cm) - White (M) - White (B) - WC",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ23WHSMR",
+    "brandSku": "F3000/101A",
+    "description": "Fanco Horizon 2.0 DC - 52\" (132cm) - White - Smart Remote",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ33BLSMR",
+    "brandSku": "F3000/202B",
+    "description": "Fanco Horizon 2.1 DC - 52'' (132cm) - Black (M) - Black (B) - SR",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ33WHSMR",
+    "brandSku": "F3000/101B",
+    "description": "Fanco Horizon 2.1 DC - 52'' (132cm) - White (M) - White (B) - SR",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ43BL",
+    "brandSku": "F3000/202C",
+    "description": "Fanco Horizon 2.2 DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ43WH",
+    "brandSku": "F3000/101C",
+    "description": "Fanco Horizon 2.2 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ25BLW",
+    "brandSku": "F3030/202A",
+    "description": "Fanco Horizon 2.0 DC - 64'' (162cm) - Black (M) - Black (B) - WC",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ25BLSMR",
+    "brandSku": "F3020/202A",
+    "description": "Fanco Horizon 2.0 DC - 64'' (162cm) - Black (M) - Black (B) - SR",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ25BRSMR",
+    "brandSku": "F3020/303A",
+    "description": "Fanco Horizon 2.0 DC - 64'' (162cm) - Bronze (M) - Bronze (B) - SR",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ25BRW",
+    "brandSku": "F3030/303A",
+    "description": "Fanco Horizon 2.0 DC - 64'' (162cm) - Bronze (M) - Bronze (B) - WC",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ25WHW",
+    "brandSku": "F3030/101A",
+    "description": "Fanco Horizon 2.0 DC - 64'' (162cm) - White (M) - White (B) - WC",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ25WHSMR",
+    "brandSku": "F3020/101A",
+    "description": "Fanco Horizon 2.0 DC - 64'' (162cm) - White (M) - White (B) - SR",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ35BLSMR",
+    "brandSku": "F3020/202B",
+    "description": "Fanco Horizon 2.1 DC - 64'' (162cm) - Black (M) - Black (B) - SR",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ35WHSMR",
+    "brandSku": "F3020/101B",
+    "description": "Fanco Horizon 2.1 DC - 64'' (162cm) - White (M) - White (B) - SR",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ45BL",
+    "brandSku": "F3020/202C",
+    "description": "Fanco Horizon 2.2 DC - 64'' (162cm) - Black (M) - Black (B)",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCHZ45WH",
+    "brandSku": "F3020/101C",
+    "description": "Fanco Horizon 2.2 DC - 64'' (162cm) - White (M) - White (B)",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CLFCHZ2LEDBL",
+    "brandSku": "F3041/200A",
+    "description": "Fanco Horizon v2 DC - Light Kit - Black - CCT LED",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CLFCHZ2LEDBR",
+    "brandSku": "F3041/300A",
+    "description": "Fanco Horizon v2 DC - Light Kit - Bronze - CCT LED",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CLFCHZ2LEDWH",
+    "brandSku": "F3041/100A",
+    "description": "Fanco Horizon v2 DC - Light Kit - White - CCT LED",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCHZ33BLSMR-LED",
+    "brandSku": "KF3001/202B",
+    "description": "Fanco Horizon 2.1 DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCHZ33WHSMR-LED",
+    "brandSku": "KF3001/101B",
+    "description": "Fanco Horizon 2.1 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCHZ35BLSMR-LED",
+    "brandSku": "KF3021/202B",
+    "description": "Fanco Horizon 2.1 DC - 64'' (162cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCHZ35WHSMR-LED",
+    "brandSku": "KF3021/101B",
+    "description": "Fanco Horizon 2.1 DC - 64'' (162cm) - White (M) - White (B) - CCT LED",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCHZ43BL-LED",
+    "brandSku": "KF3001/202C",
+    "description": "Fanco Horizon 2.1 DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCHZ43WH-LED",
+    "brandSku": "KF3001/101C",
+    "description": "Fanco Horizon 2.1 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCHZ45BL-LED",
+    "brandSku": "KF3021/202C",
+    "description": "Fanco Horizon 2.1 DC - 64'' (162cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCHZ45WH-LED",
+    "brandSku": "KF3021/101C",
+    "description": "Fanco Horizon 2.1 DC - 64'' (162cm) - White (M) - White (B) - CCT LED",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCHZ43BL-WC",
+    "brandSku": "KF3010/202C",
+    "description": "Fanco Horizon 2.2 DC - 52'' (132cm) - Black (M) - Black (B) - Remote & Wall Control",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCHZ43WH-WC",
+    "brandSku": "KF3010/101C",
+    "description": "Fanco Horizon 2.2 DC - 52'' (132cm) - White (M) - White (B) - Remote & Wall Control",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCHZ45BL-WC",
+    "brandSku": "KF3030/202C",
+    "description": "Fanco Horizon 2.2 DC - 64'' (162cm) - Black (M) - Black (B) - Remote & Wall Control",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCHZ45WH-WC",
+    "brandSku": "KF3030/101C",
+    "description": "Fanco Horizon 2.2 DC - 64'' (162cm) - White (M) - White (B) - Remote & Wall Control",
+    "family": "Horizon DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-horizon-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID2BLW",
+    "brandSku": "F8010/202A",
+    "description": "Fanco Infinity-iD DC - 48'' (122cm) - Black (M) - Black (B) - WC",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID2BLSMR",
+    "brandSku": "F8000/202A",
+    "description": "Fanco Infinity-iD DC - 48'' (122cm) - Black (M) - Black (B) - SR",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID22BL",
+    "brandSku": "F8000/202B",
+    "description": "Fanco Infinity-iD 2.1 DC - 48'' (122cm) - Black (M) - Black (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID2BSGSMR",
+    "brandSku": "F8000/222A",
+    "description": "Fanco Infinity-iD DC - 48'' (122cm) - Black (M) - Dark Spotted Gum (B) - SR",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID22BSG",
+    "brandSku": "F8000/222B",
+    "description": "Fanco Infinity-iD 2.1 DC - 48'' (122cm) - Black (M) - Spotted Gum (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID2WHW",
+    "brandSku": "F8010/101A",
+    "description": "Fanco Infinity-iD DC - 48'' (122cm) - White (M) - White (B) - WC",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID2WHSMR",
+    "brandSku": "F8000/101A",
+    "description": "Fanco Infinity-iD DC - 48'' (122cm) - White (M) - White (B) - SR",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID22WH",
+    "brandSku": "F8000/101B",
+    "description": "Fanco Infinity-iD 2.1 DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID2WHNSMR",
+    "brandSku": "F8000/121A",
+    "description": "Fanco Infinity-iD DC - 48'' (122cm) - White (M) - Beechwood (B) - SR",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID22WHN",
+    "brandSku": "F8000/121B",
+    "description": "Fanco Infinity-iD 2.1 DC - 48'' (122cm) - White (M) - Beechwood (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID2LBLSMR",
+    "brandSku": "F8001/202A",
+    "description": "Fanco Infinity-iD DC - 48\" (122cm) - Black - Smart Remote - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID2LBSGSMR",
+    "brandSku": "F8001/222A",
+    "description": "Fanco Infinity-iD DC - 48\" (122cm) - Dark Spotted Gum - Smart Remote - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID2LWHNSMR",
+    "brandSku": "F8001/121A",
+    "description": "Fanco Infinity-iD DC - 48\" (122cm) - Beechwood - Smart Remote - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID2LWHSMR",
+    "brandSku": "F8001/101A",
+    "description": "Fanco Infinity-iD DC - 48\" (122cm) - White - Smart Remote - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID22LBLSMR",
+    "brandSku": "F8001/202B",
+    "description": "Fanco Infinity-iD 2.1 DC - 48'' (122cm) - Black (M) - Black (B) - Stepless CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID22LBSGSMR",
+    "brandSku": "F8001/222B",
+    "description": "Fanco Infinity-iD 2.1 DC - 48'' (122cm) - Black (M) - Spotted Gum (B) - Stepless CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID22LWHNSMR",
+    "brandSku": "F8001/121B",
+    "description": "Fanco Infinity-iD 2.1 DC - 48'' (122cm) - White (M) - Beechwood (B) - Stepless CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID22LWHSMR",
+    "brandSku": "F8001/101B",
+    "description": "Fanco Infinity-iD 2.1 DC - 48'' (122cm) - White (M) - White (B) - Stepless CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID32BL",
+    "brandSku": "F8000/202C",
+    "description": "Fanco Infinity-iD v3 DC - 48'' (122cm) - Black (M) - Black (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID32WH",
+    "brandSku": "F8000/101C",
+    "description": "Fanco Infinity-iD v3 DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID32WHNA",
+    "brandSku": "F8000/121C",
+    "description": "Fanco Infinity-iD v3 DC - 48'' (122cm) - White (M) - Beechwood (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID32LBL",
+    "brandSku": "F8001/202C",
+    "description": "Fanco Infinity-iD v3 DC - 48'' (122cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID32LWH",
+    "brandSku": "F8001/101C",
+    "description": "Fanco Infinity-iD v3 DC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID32LWHNA",
+    "brandSku": "F8001/121C",
+    "description": "Fanco Infinity-iD v3 DC - 48'' (122cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID42BL",
+    "brandSku": "F8000/202D",
+    "description": "Fanco Infinity-iD v4 DC - 48'' (122cm) - Black (M) - Black (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID42WH",
+    "brandSku": "F8000/101D",
+    "description": "Fanco Infinity-iD v4 DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID42WHNA",
+    "brandSku": "F8000/121D",
+    "description": "Fanco Infinity-iD v4 DC - 48'' (122cm) - White (M) - Beechwood (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID42LBL",
+    "brandSku": "F8001/202D",
+    "description": "Fanco Infinity-iD v4 DC - 48'' (122cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID42LWH",
+    "brandSku": "F8001/101D",
+    "description": "Fanco Infinity-iD v4 DC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID42LWHNA",
+    "brandSku": "F8001/121D",
+    "description": "Fanco Infinity-iD v4 DC - 48'' (122cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID4BLSMR",
+    "brandSku": "F8030/202A",
+    "description": "Fanco Infinity-iD DC - 54'' (137cm) - Black (M) - Black (B) - SR",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID24BL",
+    "brandSku": "F8030/202B",
+    "description": "Fanco Infinity-iD 2.1 DC - 54\" (137cm) - Black (M) - Black (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID4BLW",
+    "brandSku": "F8020/202A",
+    "description": "Fanco Infinity-iD DC - 54'' (137cm) - Black (M) - Black (B) - WC",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID4BSGSMR",
+    "brandSku": "F8030/222A",
+    "description": "Fanco Infinity-iD DC - 54'' (137cm) - Black (M) - Dark Spotted Gum (B) - SR",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID24BSG",
+    "brandSku": "F8030/222B",
+    "description": "Fanco Infinity-iD 2.1 DC - 54'' (137cm) - Black (M) - Spotted Gum (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID4WHW",
+    "brandSku": "F8020/101A",
+    "description": "Fanco Infinity-iD DC - 54'' (137cm) - White (M) - White (B) - WC",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID4WHSMR",
+    "brandSku": "F8030/101A",
+    "description": "Fanco Infinity-iD DC - 54'' (137cm) - White (M) - White (B) - SR",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID24WH",
+    "brandSku": "F8030/101B",
+    "description": "Fanco Infinity-iD 2.1 DC - 54'' (137cm) - White (M) - White (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID4WHNSMR",
+    "brandSku": "F8030/121A",
+    "description": "Fanco Infinity-iD DC - 54'' (137cm) - White (M) - Beechwood (B) - SR",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID24WHN",
+    "brandSku": "F8030/121B",
+    "description": "Fanco Infinity-iD 2.1 DC - 54'' (137cm) - White (M) - Beechwood (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID4LBLSMR",
+    "brandSku": "F8031/202A",
+    "description": "Fanco Infinity-iD DC - 54\" (137cm) - Black  - Smart Remote - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID4LBSGSMR",
+    "brandSku": "F8031/222A",
+    "description": "Fanco Infinity-iD DC - 54\" (137cm) - Dark Spotted Gum - Smart Remote - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID4LWHSMR",
+    "brandSku": "F8031/101A",
+    "description": "Fanco Infinity-iD DC - 54\" (137cm) - White - Smart Remote - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID4LWHNSMR",
+    "brandSku": "F8031/121A",
+    "description": "Fanco Infinity-iD DC - 54\" (137cm) - Beechwood - Smart Remote - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID24LBLSMR",
+    "brandSku": "F8031/202B",
+    "description": "Fanco Infinity-iD 2.1 DC - 54'' (137cm) - Black (M) - Black (B) - Stepless CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID24LBSGSMR",
+    "brandSku": "F8031/222B",
+    "description": "Fanco Infinity-iD 2.1 DC - 54'' (137cm) - Black (M) - Spotted Gum (B) - Stepless CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID24LWHSMR",
+    "brandSku": "F8031/101B",
+    "description": "Fanco Infinity-iD 2.1 DC - 54'' (137cm) - White (M) - White (B) - Stepless CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID24LWHNSMR",
+    "brandSku": "F8031/121B",
+    "description": "Fanco Infinity-iD 2.1 DC - 54'' (137cm) - White (M) - Beechwood (B) - Stepless CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID34BL",
+    "brandSku": "F8030/202C",
+    "description": "Fanco Infinity-iD v3 DC - 54'' (137cm) - Black (M) - Black (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID34WH",
+    "brandSku": "F8030/101C",
+    "description": "Fanco Infinity-iD v3 DC - 54'' (137cm) - White (M) - White (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID34WHNA",
+    "brandSku": "F8030/121C",
+    "description": "Fanco Infinity-iD v3 DC - 54'' (137cm) - White (M) - Beechwood (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID34LWH",
+    "brandSku": "F8031/101C",
+    "description": "Fanco Infinity-iD v3 DC - 54'' (137cm) - White (M) - White (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID34LWHNA",
+    "brandSku": "F8031/121C",
+    "description": "Fanco Infinity-iD v3 DC - 54'' (137cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID44BL",
+    "brandSku": "F8030/202D",
+    "description": "Fanco Infinity-iD v4 DC - 54'' (137cm) - Black (M) - Black (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID44WH",
+    "brandSku": "F8030/101D",
+    "description": "Fanco Infinity-iD v4 DC - 54'' (137cm) - White (M) - White (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID44WHNA",
+    "brandSku": "F8030/121D",
+    "description": "Fanco Infinity-iD v4 DC - 54'' (137cm) - White (M) - Beechwood (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID44LWH",
+    "brandSku": "F8031/101D",
+    "description": "Fanco Infinity-iD v4 DC - 54'' (137cm) - White (M) - White (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID44LWHNA",
+    "brandSku": "F8031/121D",
+    "description": "Fanco Infinity-iD v4 DC - 54'' (137cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID5BL",
+    "brandSku": "F8040/202A",
+    "description": "Fanco Infinity-iD DC - 64'' (162cm) - Black (M) - Black (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID5BSG",
+    "brandSku": "F8040/222A",
+    "description": "Fanco Infinity-iD DC - 64'' (163cm) - Black (M) - Spotted Gum (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID5WHN",
+    "brandSku": "F8040/121A",
+    "description": "Fanco Infinity-iD DC - 64'' (163cm) - White (M) - Beechwood (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID5WH",
+    "brandSku": "F8040/101A",
+    "description": "Fanco Infinity-iD DC - 64'' (162cm) - White (M) - White (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID5LBL",
+    "brandSku": "F8041/202A",
+    "description": "Fanco Infinity-iD DC - 64'' (163cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID5LBSG",
+    "brandSku": "F8041/222A",
+    "description": "Fanco Infinity-iD DC - 64'' (163cm) - Black (M) - Spotted Gum (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID5LWHN",
+    "brandSku": "F8041/121A",
+    "description": "Fanco Infinity-iD DC - 64'' (163cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID5LWH",
+    "brandSku": "F8041/101A",
+    "description": "Fanco Infinity-iD DC - 64'' (162cm) - White (M) - White (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID25BL",
+    "brandSku": "F8040/200B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - MOTOR ONLY - Black",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID25WH",
+    "brandSku": "F8040/100B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - MOTOR ONLY - White",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID25LBL",
+    "brandSku": "F8041/200B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - MOTOR ONLY - Black - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID25LWH",
+    "brandSku": "F8041/100B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - MOTOR ONLY - White - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CBFCINID25BL",
+    "brandSku": "F8040/002B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - BLADES ONLY - Black",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CBFCINID25NA",
+    "brandSku": "F8040/021B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - BLADES ONLY - Beechwood",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CBFCINID25SG",
+    "brandSku": "F8040/022B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - BLADES ONLY - Spotted Gum",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CBFCINID25WH",
+    "brandSku": "F8040/001B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - BLADES ONLY - White",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CBFCINID25LBL",
+    "brandSku": "F8041/002B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - BLADES ONLY - Black - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CBFCINID25LNA",
+    "brandSku": "F8041/021B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - BLADES ONLY - Beechwood - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CBFCINID25LSG",
+    "brandSku": "F8041/022B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - BLADES ONLY - Spotted Gum - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CBFCINID25LWH",
+    "brandSku": "F8041/001B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - BLADES ONLY - White - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID25BL-BL",
+    "brandSku": "KF8040/202B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - Black (M) - Black (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID25WH-NA",
+    "brandSku": "KF8040/121B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - White (M) - Beechwood (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID25BL-SG",
+    "brandSku": "KF8040/222B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - Black (M) - Spotted Gum (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID25WH-WH",
+    "brandSku": "KF8040/101B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - White (M) - White (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID25LBL-BL",
+    "brandSku": "KF8041/202B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID25LWH-NA",
+    "brandSku": "KF8041/121B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID25LBL-SG",
+    "brandSku": "KF8041/222B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - Black (M) - Spotted Gum (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID25LWH-WH",
+    "brandSku": "KF8041/101B",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - White (M) - White (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINID35BL",
+    "brandSku": "F8060/200C",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - MOTOR ONLY - Black",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID35WH",
+    "brandSku": "F8060/100C",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - MOTOR ONLY - White",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID35LWH",
+    "brandSku": "F8061/100C",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - MOTOR ONLY - White - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CBFCINID35BL",
+    "brandSku": "F8060/002C",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - BLADES ONLY - Black",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CBFCINID35NA",
+    "brandSku": "F8060/021C",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - BLADES ONLY - Beechwood",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CBFCINID35WH",
+    "brandSku": "F8060/001C",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - BLADES ONLY - White",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CBFCINID35LNA",
+    "brandSku": "F8061/021C",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - BLADES ONLY - Beechwood - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CBFCINID35LWH",
+    "brandSku": "F8061/001C",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - BLADES ONLY - White - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID45BL",
+    "brandSku": "F8060/200D",
+    "description": "Fanco Infinity-iD v4 DC - 60'' (152cm) - MOTOR ONLY - Black",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID45WH",
+    "brandSku": "F8060/100D",
+    "description": "Fanco Infinity-iD v4 DC - 60'' (152cm) - MOTOR ONLY - White",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "CFFCINID45LWH",
+    "brandSku": "F8061/100D",
+    "description": "Fanco Infinity-iD v4 DC - 60'' (152cm) - MOTOR ONLY - White - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINID35BL-BL",
+    "brandSku": "KF8060/202C",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - Black (M) - Black (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINID35WH-NA",
+    "brandSku": "KF8060/121C",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - White (M) - Beechwood (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINID35WH-WH",
+    "brandSku": "KF8060/101C",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - White (M) - White (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINID35LWH-NA",
+    "brandSku": "KF8061/121C",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINID35LWH-WH",
+    "brandSku": "KF8061/101C",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - White (M) - White (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINID45BL-BL",
+    "brandSku": "KF8060/202D",
+    "description": "Fanco Infinity-iD v4 DC - 60'' (152cm) - Black (M) - Black (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINID45WH-NA",
+    "brandSku": "KF8060/121D",
+    "description": "Fanco Infinity-iD v4 DC - 60'' (152cm) - White (M) - Beechwood (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINID45WH-WH",
+    "brandSku": "KF8060/101D",
+    "description": "Fanco Infinity-iD v4 DC - 60'' (152cm) - White (M) - White (B)",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINID45LWH-NA",
+    "brandSku": "KF8061/121D",
+    "description": "Fanco Infinity-iD v4 DC - 60'' (152cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINID45LWH-WH",
+    "brandSku": "KF8061/101D",
+    "description": "Fanco Infinity-iD v4 DC - 60'' (152cm) - White (M) - White (B) - CCT LED",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual-v5.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINID32BL-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 48'' (122cm) - Black (M) - Black (B) - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID32WH-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 48'' (122cm) - White (M) - White (B) - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID32WHNA-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 48'' (122cm) - White (M) - Beechwood (B) - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID32LBL-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 48'' (122cm) - Black (M) - Black (B) - CCT LED - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID32LWH-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 48'' (122cm) - White (M) - White (B) - CCT LED - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID32LWHNA-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 48'' (122cm) - White (M) - Beechwood (B) - CCT LED - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID34BL-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 54'' (137cm) - Black (M) - Black (B) - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID34WH-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 54'' (137cm) - White (M) - White (B) - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID34WHNA-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 54'' (137cm) - White (M) - Beechwood (B) - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID34LWH-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 54'' (137cm) - White (M) - White (B) - CCT LED - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID34LWHNA-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 54'' (137cm) - White (M) - Beechwood (B) - CCT LED - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID35BL-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - Black (M) - Black (B) - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID35WHNA-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - White (M) - Beechwood (B) - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID35WH-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - White (M) - White (B) - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID35LWHNA-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - White (M) - Beechwood (B) - CCT LED - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID35LWH-SM",
+    "brandSku": "n/a",
+    "description": "Fanco Infinity-iD v3 DC - 60'' (152cm) - White (M) - White (B) - CCT LED - SMART Module",
+    "family": "Infinity-iD DC",
+    "manualVersion": "5",
+    "fileName": "fanco-infinity-id-dc-manual.pdf"
+  },
+  {
+    "sku": "W-CFFCINID22BL-WC",
+    "brandSku": "KF8010/202B",
+    "description": "Fanco Infinity-iD DC - 48'' (122cm) - Black (M) - Black (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID22BSG-WC",
+    "brandSku": "KF8010/222B",
+    "description": "Fanco Infinity-iD DC - 48'' (122cm) - Black (M) - Spotted Gum (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID22WH-WC",
+    "brandSku": "KF8010/101B",
+    "description": "Fanco Infinity-iD DC - 48'' (122cm) - White (M) - White (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID22WHN-WC",
+    "brandSku": "KF8010/121B",
+    "description": "Fanco Infinity-iD DC - 48'' (122cm) - White (M) - Beechwood (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID24BL-WC",
+    "brandSku": "KF8020/202B",
+    "description": "Fanco Infinity-iD DC - 54'' (137cm) - Black (M) - Black (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID24BSG-WC",
+    "brandSku": "KF8020/222B",
+    "description": "Fanco Infinity-iD DC - 54'' (137cm) - Black (M) - Spotted Gum (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID24WH-WC",
+    "brandSku": "KF8020/101B",
+    "description": "Fanco Infinity-iD DC - 54'' (137cm) - White (M) - White (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID24WHN-WC",
+    "brandSku": "KF8020/121B",
+    "description": "Fanco Infinity-iD DC - 54'' (137cm) - White (M) - Beechwood (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID5BL-WC",
+    "brandSku": "KF8050/202B",
+    "description": "Fanco Infinity-iD DC - 64'' (163cm) - Black (M) - Black (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID5BSG-WC",
+    "brandSku": "KF8050/222B",
+    "description": "Fanco Infinity-iD DC - 64'' (163cm) - Black (M) - Spotted Gum (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID5WHN-WC",
+    "brandSku": "KF8050/121B",
+    "description": "Fanco Infinity-iD DC - 64'' (163cm) - White (M) - Beechwood (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID5WH-WC",
+    "brandSku": "KF8050/101B",
+    "description": "Fanco Infinity-iD DC - 64'' (163cm) - White (M) - White (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID25BL-WC",
+    "brandSku": "KF8050/202C",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - Black (M) - Black (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID25BSG-WC",
+    "brandSku": "KF8050/222C",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - Black (M) - Spotted Gum (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID25WHN-WC",
+    "brandSku": "KF8050/121C",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - White (M) - Beechwood (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCINID25WH-WC",
+    "brandSku": "KF8050/101C",
+    "description": "Fanco Infinity-iD 2.1 DC - 64'' (163cm) - White (M) - White (B) - Remote & Wall Control",
+    "family": "Infinity-iD DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-infinity-id-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCINP12WHNA",
+    "brandSku": "F8110/121A",
+    "description": "Fanco Infinity-iD Profile DC - 48'' (122cm) - White (M) - Beechwood (B)",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCINP12WH",
+    "brandSku": "F8110/101A",
+    "description": "Fanco Infinity-iD Profile DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCINP12LWHNA",
+    "brandSku": "F8111/121A",
+    "description": "Fanco Infinity-iD Profile DC - 48'' (122cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCINP12LWH",
+    "brandSku": "F8111/101A",
+    "description": "Fanco Infinity-iD Profile DC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCINP14WHNA",
+    "brandSku": "F8120/121A",
+    "description": "Fanco Infinity-iD Profile DC - 54'' (137cm) - White (M) - Beechwood (B)",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCINP14WH",
+    "brandSku": "F8120/101A",
+    "description": "Fanco Infinity-iD Profile DC - 54'' (137cm) - White (M) - White (B)",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCINP14LWHNA",
+    "brandSku": "F8121/121A",
+    "description": "Fanco Infinity-iD Profile DC - 54'' (137cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCINP14LWH",
+    "brandSku": "F8121/101A",
+    "description": "Fanco Infinity-iD Profile DC - 54'' (137cm) - White (M) - White (B) - CCT LED",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCINP15WH",
+    "brandSku": "F8140/101A",
+    "description": "Fanco Infinity-iD Profile DC - 60'' (152cm) - MOTOR ONLY - White",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCINP15LWH",
+    "brandSku": "F8141/101A",
+    "description": "Fanco Infinity-iD Profile DC - 60'' (152cm) - MOTOR ONLY - White - CCT LED",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINP15WH-NA",
+    "brandSku": "KF8140/121A",
+    "description": "Fanco Infinity-iD Profile DC - 60'' (152cm) - White (M) - Beechwood (B)",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINP15WH-WH",
+    "brandSku": "KF8140/101A",
+    "description": "Fanco Infinity-iD Profile DC - 60'' (152cm) - White (M) - White (B)",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINP15LWH-NA",
+    "brandSku": "KF8141/121A",
+    "description": "Fanco Infinity-iD Profile DC - 60'' (152cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "W-CFFCINP15LWH-WH",
+    "brandSku": "KF8141/101A",
+    "description": "Fanco Infinity-iD Profile DC - 60'' (152cm) - White (M) - White (B) - CCT LED",
+    "family": "Infinity-iD Profile DC",
+    "manualVersion": "2",
+    "fileName": "fanco-infinity-id-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCOR24BK",
+    "brandSku": "F0000/202A",
+    "description": "Fanco Origin v2 DC - 56'' (142cm) - Black (M) - Black (B)",
+    "family": "Origin DC",
+    "manualVersion": "2",
+    "fileName": "fanco-origin-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCOR24KO",
+    "brandSku": "F0000/505A",
+    "description": "Fanco Origin v2 DC - 56'' (142cm) - Koa (M) - Koa (B)",
+    "family": "Origin DC",
+    "manualVersion": "2",
+    "fileName": "fanco-origin-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCOR24WH",
+    "brandSku": "F0000/101A",
+    "description": "Fanco Origin v2 DC - 56'' (142cm) - White (M) - White (B)",
+    "family": "Origin DC",
+    "manualVersion": "2",
+    "fileName": "fanco-origin-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CLFCOR2CCT",
+    "brandSku": "F0001/000A",
+    "description": "CCT Light Kit for Fanco Origin DC (Three Selectable Colour Temperatures) (v2)",
+    "family": "Origin DC",
+    "manualVersion": "2",
+    "fileName": "fanco-origin-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCOR34BK",
+    "brandSku": "F0000/202B",
+    "description": "Fanco Origin v3 DC - 56'' (142cm) - Black (M) - Black (B)",
+    "family": "Origin DC",
+    "manualVersion": "2",
+    "fileName": "fanco-origin-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCOR34KO",
+    "brandSku": "F0000/505B",
+    "description": "Fanco Origin v3 DC - 56'' (142cm) - Koa (M) - Koa (B)",
+    "family": "Origin DC",
+    "manualVersion": "2",
+    "fileName": "fanco-origin-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCOR34WH",
+    "brandSku": "F0000/101B",
+    "description": "Fanco Origin v3 DC - 56'' (142cm) - White (M) - White (B)",
+    "family": "Origin DC",
+    "manualVersion": "2",
+    "fileName": "fanco-origin-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CLFCOR3CCT",
+    "brandSku": "F0001/000B",
+    "description": "Fanco Origin DC 2021 - CCT LED Light Kit",
+    "family": "Origin DC",
+    "manualVersion": "2",
+    "fileName": "fanco-origin-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "W-CFFCOR34BK-CCT",
+    "brandSku": "KF0001/202B",
+    "description": "Fanco Origin v3 DC - 56'' (142cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Origin DC",
+    "manualVersion": "2",
+    "fileName": "fanco-origin-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "W-CFFCOR34KO-CCT",
+    "brandSku": "KF0001/505B",
+    "description": "Fanco Origin v3 DC - 56'' (142cm) - Koa (M) - Koa (B) - CCT LED",
+    "family": "Origin DC",
+    "manualVersion": "2",
+    "fileName": "fanco-origin-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "W-CFFCOR34WH-CCT",
+    "brandSku": "KF0001/101B",
+    "description": "Fanco Origin v3 DC - 56'' (142cm) - White (M) - White (B) - CCT LED",
+    "family": "Origin DC",
+    "manualVersion": "2",
+    "fileName": "fanco-origin-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCST1WHSMR",
+    "brandSku": "F9000/101A",
+    "description": "Fanco Studio DC - 42'' (107cm) - White (M) - White (B) - SR",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST1WHNSMR",
+    "brandSku": "F9000/121A",
+    "description": "Fanco Studio DC - 42'' (107cm) - White (M) - Beechwood (B) - SR",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST21WH",
+    "brandSku": "F9000/101B",
+    "description": "Fanco Studio 2.1 DC - 42'' (107cm) - White (M) - White (B)",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST21WHN",
+    "brandSku": "F9000/121B",
+    "description": "Fanco Studio 2.1 DC - 42'' (107cm) - White (M) - Beechwood (B)",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST1LWHSMR",
+    "brandSku": "F9001/101A",
+    "description": "Fanco Studio DC - 42'' (107cm) - White (M) - White (B) - CCT LED - SR",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST1LWHNSMR",
+    "brandSku": "F9001/121A",
+    "description": "Fanco Studio DC - 42'' (107cm) - White (M) - Beechwood (B) - CCT LED - SR",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST21LWHSMR",
+    "brandSku": "F9001/101B",
+    "description": "Fanco Studio DC - 42'' (107cm) - White (M) - White (B) - Stepless CCT LED",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST21LWHNSMR",
+    "brandSku": "F9001/121B",
+    "description": "Fanco Studio DC - 42'' (107cm) - White (M) - Beechwood (B) - Stepless CCT LED",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST2WHW",
+    "brandSku": "F9020/101A",
+    "description": "Fanco Studio DC - 48'' (122cm) - White (M) - White (B) - WC",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST2WHSMR",
+    "brandSku": "F9010/101A",
+    "description": "Fanco Studio DC - 48'' (122cm) - White (M) - White (B) - SR",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST2WHNSMR",
+    "brandSku": "F9010/121A",
+    "description": "Fanco Studio DC - 48'' (122cm) - White (M) - Beechwood (B) - SR",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST22WH",
+    "brandSku": "F9010/101B",
+    "description": "Fanco Studio 2.1 DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST22WHN",
+    "brandSku": "F9010/121B",
+    "description": "Fanco Studio 2.1 DC - 48'' (122cm) - White (M) - Beechwood (B)",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST2LWHSMR",
+    "brandSku": "F9011/101A",
+    "description": "Fanco Studio DC - 48'' (122cm) - White (M) - White (B) - CCT LED - SR",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST2LWHNSMR",
+    "brandSku": "F9011/121A",
+    "description": "Fanco Studio DC - 48'' (122cm) - White (M) - Beechwood (B) - CCT LED - SR",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST22LWHSMR",
+    "brandSku": "F9011/101B",
+    "description": "Fanco Studio DC - 48'' (122cm) - White (M) - White (B) - Stepless CCT LED",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCST22LWHNSMR",
+    "brandSku": "F9011/121B",
+    "description": "Fanco Studio DC - 48'' (122cm) - White (M) - Beechwood (B) - Stepless CCT LED",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCST21WH-WC",
+    "brandSku": "KF9030/101B",
+    "description": "Fanco Studio 2.1 DC - 42'' (107cm) - White (M) - White (B) - Remote & Wall Control",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCST21WHN-WC",
+    "brandSku": "KF9030/121B",
+    "description": "Fanco Studio 2.1 DC - 42'' (107cm) - White (M) - Beechwood (B) - Remote & Wall Control",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCST22WHN-WC",
+    "brandSku": "KF9020/101B",
+    "description": "Fanco Studio 2.1 DC - 48'' (122cm) - White (M) - Beechwood (B) - Remote & Wall Control",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "W-CFFCST22WH-WC",
+    "brandSku": "KF9020/121B",
+    "description": "Fanco Studio 2.1 DC - 48'' (122cm) - White (M) - White (B) - Remote & Wall Control",
+    "family": "Studio DC",
+    "manualVersion": "2.5",
+    "fileName": "fanco-studio-dc-manual-v2.5.pdf"
+  },
+  {
+    "sku": "CFFCTY3BL",
+    "brandSku": "F4010/202A",
+    "description": "Fanco Eco Style DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY3BLK",
+    "brandSku": "F4010/205A",
+    "description": "Fanco Eco Style DC - 52'' (132cm) - Black (M) - Koa (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY3WH",
+    "brandSku": "F4010/101A",
+    "description": "Fanco Eco Style DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY3WHN",
+    "brandSku": "F4010/121A",
+    "description": "Fanco Eco Style DC - 52'' (132cm) - White (M) - Beechwood (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY3LBL",
+    "brandSku": "F4011/202A",
+    "description": "Fanco Eco Style DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY3LBLK",
+    "brandSku": "F4011/205A",
+    "description": "Fanco Eco Style DC - 52'' (132cm) - Black (M) - Koa (B) - CCT LED",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY3LWH",
+    "brandSku": "F4011/101A",
+    "description": "Fanco Eco Style DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY3LWHN",
+    "brandSku": "F4011/121A",
+    "description": "Fanco Eco Style DC - 52'' (132cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY23BL",
+    "brandSku": "F4010/202B",
+    "description": "Fanco Eco Style v2 DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "3.4",
+    "fileName": "fanco-eco-style-dc-manual-v3.4.pdf"
+  },
+  {
+    "sku": "CFFCTY23BLK",
+    "brandSku": "F4010/205B",
+    "description": "Fanco Eco Style v2 DC - 52'' (132cm) - Black (M) - Koa (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "3.4",
+    "fileName": "fanco-eco-style-dc-manual-v3.4.pdf"
+  },
+  {
+    "sku": "CFFCTY23WH",
+    "brandSku": "F4010/101B",
+    "description": "Fanco Eco Style v2 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "3.4",
+    "fileName": "fanco-eco-style-dc-manual-v3.4.pdf"
+  },
+  {
+    "sku": "CFFCTY23WHN",
+    "brandSku": "F4010/121B",
+    "description": "Fanco Eco Style v2 DC - 52'' (132cm) - White (M) - Beechwood (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "3.4",
+    "fileName": "fanco-eco-style-dc-manual-v3.4.pdf"
+  },
+  {
+    "sku": "CFFCTY23LBL",
+    "brandSku": "F4011/202B",
+    "description": "Fanco Eco Style v2 DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Eco Style DC",
+    "manualVersion": "3.4",
+    "fileName": "fanco-eco-style-dc-manual-v3.4.pdf"
+  },
+  {
+    "sku": "CFFCTY23LBLK",
+    "brandSku": "F4011/205B",
+    "description": "Fanco Eco Style v2 DC - 52'' (132cm) - Black (M) - Koa (B) - CCT LED",
+    "family": "Eco Style DC",
+    "manualVersion": "3.4",
+    "fileName": "fanco-eco-style-dc-manual-v3.4.pdf"
+  },
+  {
+    "sku": "CFFCTY23LWH",
+    "brandSku": "F4011/101B",
+    "description": "Fanco Eco Style v2 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Eco Style DC",
+    "manualVersion": "3.4",
+    "fileName": "fanco-eco-style-dc-manual-v3.4.pdf"
+  },
+  {
+    "sku": "CFFCTY23LWHN",
+    "brandSku": "F4011/121B",
+    "description": "Fanco Eco Style v2 DC - 52'' (132cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Eco Style DC",
+    "manualVersion": "3.4",
+    "fileName": "fanco-eco-style-dc-manual-v3.4.pdf"
+  },
+  {
+    "sku": "CFFCTY5BL",
+    "brandSku": "F4020/202A",
+    "description": "Fanco Eco Style DC - 60'' (152cm) - Black (M) - Black (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY5BLK",
+    "brandSku": "F4020/205A",
+    "description": "Fanco Eco Style DC - 60'' (152cm) - Black (M) - Koa (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY5WH",
+    "brandSku": "F4020/101A",
+    "description": "Fanco Eco Style DC - 60'' (152cm) - White (M) - White (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY5WHN",
+    "brandSku": "F4020/121A",
+    "description": "Fanco Eco Style DC - 60'' (152cm) - White (M) - Beechwood (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY5LBL",
+    "brandSku": "F4021/202A",
+    "description": "Fanco Eco Style DC - 60'' (152cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY5LBLK",
+    "brandSku": "F4021/205A",
+    "description": "Fanco Eco Style DC - 60'' (152cm) - Black (M) - Koa (B) - CCT LED",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY5LWH",
+    "brandSku": "F4021/101A",
+    "description": "Fanco Eco Style DC - 60'' (152cm) - White (M) - White (B) - CCT LED",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY5LWHN",
+    "brandSku": "F4021/121A",
+    "description": "Fanco Eco Style DC - 60'' (152cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Eco Style DC",
+    "manualVersion": "2.3",
+    "fileName": "fanco-eco-style-dc-manual-v2.3.pdf"
+  },
+  {
+    "sku": "CFFCTY25BL",
+    "brandSku": "F4020/202B",
+    "description": "Fanco Eco Style v2 DC - 60'' (152cm) - Black (M) - Black (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "3.4",
+    "fileName": "fanco-eco-style-dc-manual-v3.4.pdf"
+  },
+  {
+    "sku": "CFFCTY25BLK",
+    "brandSku": "F4020/205B",
+    "description": "Fanco Eco Style v2 DC - 60'' (152cm) - Black (M) - Koa (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "3.4",
+    "fileName": "fanco-eco-style-dc-manual-v3.4.pdf"
+  },
+  {
+    "sku": "CFFCTY25WH",
+    "brandSku": "F4020/101B",
+    "description": "Fanco Eco Style v2 DC - 60'' (152cm) - White (M) - White (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "3.4",
+    "fileName": "fanco-eco-style-dc-manual-v3.4.pdf"
+  },
+  {
+    "sku": "CFFCTY25WHN",
+    "brandSku": "F4020/121B",
+    "description": "Fanco Eco Style v2 DC - 60'' (152cm) - White (M) - Beechwood (B)",
+    "family": "Eco Style DC",
+    "manualVersion": "3.4",
+    "fileName": "fanco-eco-style-dc-manual-v3.4.pdf"
+  },
+  {
+    "sku": "CFFCU22WHABS",
+    "brandSku": "F7000/101A",
+    "description": "Fanco Urban 2 Indoor/Outdoor AC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Urban 2 AC ABS",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-2-ac-abs-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CFFCU22LWHABS",
+    "brandSku": "F7001/101A",
+    "description": "Fanco Urban 2 Indoor/Outdoor AC - 48'' (122cm) - White (M) - White (B) - E27 Light",
+    "family": "Urban 2 AC ABS",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-2-ac-abs-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CFFCU23MBABS",
+    "brandSku": "F7010/202A",
+    "description": "Fanco Urban 2 Indoor/Outdoor AC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Urban 2 AC ABS",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-2-ac-abs-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CFFCU23WHABS",
+    "brandSku": "F7010/101A",
+    "description": "Fanco Urban 2 Indoor/Outdoor AC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Urban 2 AC ABS",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-2-ac-abs-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CFFCU23LMBABS",
+    "brandSku": "F7011/202A",
+    "description": "Fanco Urban 2 Indoor/Outdoor AC - 52'' (132cm) - Black (M) - Black (B) - E27 Light",
+    "family": "Urban 2 AC ABS",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-2-ac-abs-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CFFCU23LWHABS",
+    "brandSku": "F7011/101A",
+    "description": "Fanco Urban 2 Indoor/Outdoor AC - 52'' (132cm) - White (M) - White (B) - E27 Light",
+    "family": "Urban 2 AC ABS",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-2-ac-abs-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CCADRF1",
+    "brandSku": "F7000/000A",
+    "description": "Fanco Urban 2 Indoor/Outdoor AC - Remote & Receiver",
+    "family": "Urban 2 AC ABS",
+    "manualVersion": "n/a",
+    "fileName": "fanco-urban-2-ac-abs-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CFFCU23BA",
+    "brandSku": "n/a",
+    "description": "Fanco Urban 2 AC - 52'' (132cm) - Brushed Aluminium (M) - Brushed Aluminium (B)",
+    "family": "Urban 2 AC",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-2-ac-manual.pdf"
+  },
+  {
+    "sku": "CFFCU23WH",
+    "brandSku": "n/a",
+    "description": "Fanco Urban 2 AC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Urban 2 AC",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-2-ac-manual.pdf"
+  },
+  {
+    "sku": "CFFCU23LBA",
+    "brandSku": "n/a",
+    "description": "Fanco Urban 2 AC - 52'' (132cm) - Brushed Aluminium (M) - Brushed Aluminium (B) - E27 Light",
+    "family": "Urban 2 AC",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-2-ac-manual.pdf"
+  },
+  {
+    "sku": "CFFCU23LWH",
+    "brandSku": "n/a",
+    "description": "Fanco Urban 2 AC - 52'' (132cm) - White (M) - White (B) - E27 Light",
+    "family": "Urban 2 AC",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-2-ac-manual.pdf"
+  },
+  {
+    "sku": "CFFCU2CLDBA",
+    "brandSku": "n/a",
+    "description": "Fanco Urban 2 AC - 52'' (132cm) - Brushed Aluminium (M) - Brushed Aluminium (B) - CCT LED",
+    "family": "Urban 2 CCT AC",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-2-cct-ac-manual.pdf"
+  },
+  {
+    "sku": "CFFCU2CLDWH",
+    "brandSku": "n/a",
+    "description": "Fanco Urban 2 AC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Urban 2 CCT AC",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-2-cct-ac-manual.pdf"
+  },
+  {
+    "sku": "CFFCWY4MBN",
+    "brandSku": "F0500/219A",
+    "description": "Fanco Wynd v1 DC - 54'' (137cm) - Black (M) - Natural Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "n/a",
+    "fileName": "fanco-wynd-dc-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CFFCWY4MBT",
+    "brandSku": "F0500/218A",
+    "description": "Fanco Wynd v1 DC - 54'' (137cm) - Black (M) - Teak Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "n/a",
+    "fileName": "fanco-wynd-dc-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CFFCWY4ORB",
+    "brandSku": "F0500/717A",
+    "description": "Fanco Wynd v1 DC - 54'' (137cm) - Oil Rubbed Bronze (M) - Walnut Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "n/a",
+    "fileName": "fanco-wynd-dc-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CFFCWY4WHN",
+    "brandSku": "F0500/119A",
+    "description": "Fanco Wynd v1 DC - 54'' (137cm) - White (M) - Natural Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "n/a",
+    "fileName": "fanco-wynd-dc-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CFFCWY4WHW",
+    "brandSku": "F0500/120A",
+    "description": "Fanco Wynd v1 DC - 54'' (137cm) - White (M) - Whitewash Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "n/a",
+    "fileName": "fanco-wynd-dc-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CFFCWY24MBN",
+    "brandSku": "F0500/219B",
+    "description": "Fanco Wynd v2 DC - 54'' (137cm) - Black (M) - Natural Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "2",
+    "fileName": "fanco-wynd-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCWY24MBT",
+    "brandSku": "F0500/218B",
+    "description": "Fanco Wynd v2 DC - 54'' (137cm) - Black (M) - Teak Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "2",
+    "fileName": "fanco-wynd-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCWY24ORB",
+    "brandSku": "F0500/717B",
+    "description": "Fanco Wynd v2 DC - 54'' (137cm) - Oil Rubbed Bronze (M) - Walnut Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "2",
+    "fileName": "fanco-wynd-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCWY24WHN",
+    "brandSku": "F0500/119B",
+    "description": "Fanco Wynd v2 DC - 54'' (137cm) - White (M) - Natural Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "2",
+    "fileName": "fanco-wynd-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCWY24WHW",
+    "brandSku": "F0500/120B",
+    "description": "Fanco Wynd v2 DC - 54'' (137cm) - White (M) - Whitewash Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "2",
+    "fileName": "fanco-wynd-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCWY34MBN",
+    "brandSku": "F0500/219C",
+    "description": "Fanco Wynd v3 DC - 54'' (137cm) - Black (M) - Natural Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "3.2",
+    "fileName": "fanco-wynd-dc-manual-v3.2.pdf"
+  },
+  {
+    "sku": "CFFCWY34MBT",
+    "brandSku": "F0500/218C",
+    "description": "Fanco Wynd v3 DC - 54'' (137cm) - Black (M) - Teak Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "3.2",
+    "fileName": "fanco-wynd-dc-manual-v3.2.pdf"
+  },
+  {
+    "sku": "CFFCWY34ORB",
+    "brandSku": "F0500/717C",
+    "description": "Fanco Wynd v3 DC - 54'' (137cm) - Oil Rubbed Bronze (M) - Walnut Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "3.2",
+    "fileName": "fanco-wynd-dc-manual-v3.2.pdf"
+  },
+  {
+    "sku": "CFFCWY34WHN",
+    "brandSku": "F0500/119C",
+    "description": "Fanco Wynd v3 DC - 54'' (137cm) - White (M) - Natural Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "3.2",
+    "fileName": "fanco-wynd-dc-manual-v3.2.pdf"
+  },
+  {
+    "sku": "CFFCWY34WHW",
+    "brandSku": "F0500/120C",
+    "description": "Fanco Wynd v3 DC - 54'' (137cm) - White (M) - Whitewash Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "3.2",
+    "fileName": "fanco-wynd-dc-manual-v3.2.pdf"
+  },
+  {
+    "sku": "CFFCWY44MBN",
+    "brandSku": "F0500/219D",
+    "description": "Fanco Wynd v4 DC - 54'' (137cm) - Black (M) - Natural Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "4",
+    "fileName": "fanco-wynd-dc-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCWY44MBT",
+    "brandSku": "F0500/218D",
+    "description": "Fanco Wynd v4 DC - 54'' (137cm) - Black (M) - Teak Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "4",
+    "fileName": "fanco-wynd-dc-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCWY44ORB",
+    "brandSku": "F0500/717D",
+    "description": "Fanco Wynd v4 DC - 54'' (137cm) - Oil Rubbed Bronze (M) - Walnut Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "4",
+    "fileName": "fanco-wynd-dc-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCWY44WHN",
+    "brandSku": "F0500/119D",
+    "description": "Fanco Wynd v4 DC - 54'' (137cm) - White (M) - Natural Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "4",
+    "fileName": "fanco-wynd-dc-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCWY44WHW",
+    "brandSku": "F0500/120D",
+    "description": "Fanco Wynd v4 DC - 54'' (137cm) - White (M) - Whitewash Handcrafted Timber (B)",
+    "family": "Wynd DC",
+    "manualVersion": "4",
+    "fileName": "fanco-wynd-dc-manual-v4.0.pdf"
+  },
+  {
+    "sku": "CFFCSA2BLNA",
+    "brandSku": "F6000/219A",
+    "description": "Fanco Sanctuary DC - 52'' (132cm) - Black (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-sanctuary-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CFFCSA2BLTK",
+    "brandSku": "F6000/218A",
+    "description": "Fanco Sanctuary DC - 52'' (132cm) - Black (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-sanctuary-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CFFCSA2WHNA",
+    "brandSku": "F6000/119A",
+    "description": "Fanco Sanctuary DC - 52'' (132cm) - White (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-sanctuary-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CFFCSA2WHTK",
+    "brandSku": "F6000/118A",
+    "description": "Fanco Sanctuary DC - 52'' (132cm) - White (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-sanctuary-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CFFCSA2WH",
+    "brandSku": "F6000/120A",
+    "description": "Fanco Sanctuary DC - 52'' (132cm) - White (M) - Whitewash (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-sanctuary-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CFFCSA22BLNA",
+    "brandSku": "F6000/219B",
+    "description": "Fanco Sanctuary v2 DC - 52'' (132cm) - Black (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "2.1",
+    "fileName": "fanco-sanctuary-dc-manual-v2.1.pdf"
+  },
+  {
+    "sku": "CFFCSA22BLTK",
+    "brandSku": "F6000/218B",
+    "description": "Fanco Sanctuary v2 DC - 52'' (132cm) - Black (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "2.1",
+    "fileName": "fanco-sanctuary-dc-manual-v2.1.pdf"
+  },
+  {
+    "sku": "CFFCSA22WHNA",
+    "brandSku": "F6000/119B",
+    "description": "Fanco Sanctuary v2 DC - 52'' (132cm) - White (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "2.1",
+    "fileName": "fanco-sanctuary-dc-manual-v2.1.pdf"
+  },
+  {
+    "sku": "CFFCSA22WHTK",
+    "brandSku": "F6000/118B",
+    "description": "Fanco Sanctuary v2 DC - 52'' (132cm) - White (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "2.1",
+    "fileName": "fanco-sanctuary-dc-manual-v2.1.pdf"
+  },
+  {
+    "sku": "CFFCSA22WH",
+    "brandSku": "F6000/120B",
+    "description": "Fanco Sanctuary v2 DC - 52'' (132cm) - White (M) - Whitewash (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "2.1",
+    "fileName": "fanco-sanctuary-dc-manual-v2.1.pdf"
+  },
+  {
+    "sku": "CFFCSA2LBLNA",
+    "brandSku": "F6001/219A",
+    "description": "Fanco Sanctuary DC - 52'' (132cm) - Black (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-sanctuary-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CFFCSA2LBLTK",
+    "brandSku": "F6001/218A",
+    "description": "Fanco Sanctuary DC - 52'' (132cm) - Black (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-sanctuary-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CFFCSA2LWHNA",
+    "brandSku": "F6001/119A",
+    "description": "Fanco Sanctuary DC - 52'' (132cm) - White (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-sanctuary-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CFFCSA2LWHTK",
+    "brandSku": "F6001/118A",
+    "description": "Fanco Sanctuary DC - 52'' (132cm) - White (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-sanctuary-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CFFCSA2LWH",
+    "brandSku": "F6001/120A",
+    "description": "Fanco Sanctuary DC - 52'' (132cm) - White (M) - Whitewash (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-sanctuary-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CFFCSA22LBLNA",
+    "brandSku": "F6001/219B",
+    "description": "Fanco Sanctuary v2 DC - 52'' (132cm) - Black (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "2.1",
+    "fileName": "fanco-sanctuary-dc-manual-v2.1.pdf"
+  },
+  {
+    "sku": "CFFCSA22LBLTK",
+    "brandSku": "F6001/218B",
+    "description": "Fanco Sanctuary v2 DC - 52'' (132cm) - Black (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "2.1",
+    "fileName": "fanco-sanctuary-dc-manual-v2.1.pdf"
+  },
+  {
+    "sku": "CFFCSA22LWHNA",
+    "brandSku": "F6001/119B",
+    "description": "Fanco Sanctuary v2 DC - 52'' (132cm) - White (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "2.1",
+    "fileName": "fanco-sanctuary-dc-manual-v2.1.pdf"
+  },
+  {
+    "sku": "CFFCSA22LWHTK",
+    "brandSku": "F6001/118B",
+    "description": "Fanco Sanctuary v2 DC - 52'' (132cm) - White (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "2.1",
+    "fileName": "fanco-sanctuary-dc-manual-v2.1.pdf"
+  },
+  {
+    "sku": "CFFCSA22LWH",
+    "brandSku": "F6001/120B",
+    "description": "Fanco Sanctuary v2 DC - 52'' (132cm) - White (M) - Whitewash (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "2.1",
+    "fileName": "fanco-sanctuary-dc-manual-v2.1.pdf"
+  },
+  {
+    "sku": "CFFCSA4MB",
+    "brandSku": "F6010/200A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - MOTOR ONLY - Black",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCSA4WH",
+    "brandSku": "F6010/100A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - MOTOR ONLY - White",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCSA4LMB",
+    "brandSku": "F6011/200A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - MOTOR ONLY - Black - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCSA4LWH",
+    "brandSku": "F6011/100A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - MOTOR ONLY - White - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCSA26BL",
+    "brandSku": "F6010/200B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - MOTOR ONLY - Black",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CFFCSA26WH",
+    "brandSku": "F6010/100B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - MOTOR ONLY - White",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CFFCSA26LBL",
+    "brandSku": "F6011/200B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - MOTOR ONLY - Black - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CFFCSA26LWH",
+    "brandSku": "F6011/100B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - MOTOR ONLY - White - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CBFCSA4BL",
+    "brandSku": "F6010/002A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - BLADES ONLY - Black",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CBFCSA4NA",
+    "brandSku": "F6010/019A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - BLADES ONLY - Natural",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CBFCSA4TK",
+    "brandSku": "F6010/018A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - BLADES ONLY - Teak",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CBFCSA4WH",
+    "brandSku": "F6010/001A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - BLADES ONLY - White",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCSAMB",
+    "brandSku": "F6040/200A",
+    "description": "Fanco Sanctuary DC - 86\" (219cm) & 92\" (234cm) - MOTOR ONLY - Black",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCSAWH",
+    "brandSku": "F6040/100A",
+    "description": "Fanco Sanctuary DC - 86\" (219cm) & 92\" (234cm) - MOTOR ONLY - White",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCSALMB",
+    "brandSku": "F6041/200A",
+    "description": "Fanco Sanctuary DC - 86\" (219cm) & 92\" (234cm) - MOTOR ONLY - Black - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCSALWH",
+    "brandSku": "F6041/100A",
+    "description": "Fanco Sanctuary DC - 86\" (219cm) & 92\" (234cm) - MOTOR ONLY - White - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "CFFCSA28BL",
+    "brandSku": "F6040/200B",
+    "description": "Fanco Sanctuary v2 DC - 86\" (219cm) & 92\" (234cm) - MOTOR ONLY - Black",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CFFCSA28WH",
+    "brandSku": "F6040/100B",
+    "description": "Fanco Sanctuary v2 DC - 86\" (219cm) & 92\" (234cm) - MOTOR ONLY - White",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CFFCSA28LBL",
+    "brandSku": "F6041/200B",
+    "description": "Fanco Sanctuary v2 DC - 86\" (219cm) & 92\" (234cm) - MOTOR ONLY - Black - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CFFCSA28LWH",
+    "brandSku": "F6041/100B",
+    "description": "Fanco Sanctuary v2 DC - 86\" (219cm) & 92\" (234cm) - MOTOR ONLY - White - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CBFCSA5BL",
+    "brandSku": "F6020/002A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - BLADES ONLY - Black",
+    "family": "Sanctuary DC",
+    "manualVersion": "n/a",
+    "fileName": "fanco-sanctuary-dc-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CBFCSA5NA",
+    "brandSku": "F6020/019A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - BLADES ONLY - Natural",
+    "family": "Sanctuary DC",
+    "manualVersion": "n/a",
+    "fileName": "fanco-sanctuary-dc-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CBFCSA5TK",
+    "brandSku": "F6020/018A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - BLADES ONLY - Teak",
+    "family": "Sanctuary DC",
+    "manualVersion": "n/a",
+    "fileName": "fanco-sanctuary-dc-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CBFCSA5WH",
+    "brandSku": "F6020/001A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - BLADES ONLY - White",
+    "family": "Sanctuary DC",
+    "manualVersion": "n/a",
+    "fileName": "fanco-sanctuary-dc-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CBFCSA6BL",
+    "brandSku": "F6030/002A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - BLADES ONLY - Black",
+    "family": "Sanctuary DC",
+    "manualVersion": "n/a",
+    "fileName": "fanco-sanctuary-dc-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CBFCSA6NA",
+    "brandSku": "F6030/019A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - BLADES ONLY - Natural",
+    "family": "Sanctuary DC",
+    "manualVersion": "n/a",
+    "fileName": "fanco-sanctuary-dc-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CBFCSA6TK",
+    "brandSku": "F6030/018A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - BLADES ONLY - Teak",
+    "family": "Sanctuary DC",
+    "manualVersion": "n/a",
+    "fileName": "fanco-sanctuary-dc-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CBFCSA6WH",
+    "brandSku": "F6030/001A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - BLADES ONLY - White",
+    "family": "Sanctuary DC",
+    "manualVersion": "n/a",
+    "fileName": "fanco-sanctuary-dc-manual-vn/a.pdf"
+  },
+  {
+    "sku": "CBFCSA28BL",
+    "brandSku": "F6020/002B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - BLADES ONLY - Black",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CBFCSA28NA",
+    "brandSku": "F6020/019B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - BLADES ONLY - Natural",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CBFCSA28TK",
+    "brandSku": "F6020/018B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - BLADES ONLY - Teak",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CBFCSA28WH",
+    "brandSku": "F6020/001B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - BLADES ONLY - Whitewash",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CBFCSA29BL",
+    "brandSku": "F6030/002B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - BLADES ONLY - Black",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CBFCSA29NA",
+    "brandSku": "F6030/019B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - BLADES ONLY - Natural",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CBFCSA29TK",
+    "brandSku": "F6030/018B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - BLADES ONLY - Teak",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CBFCSA29WH",
+    "brandSku": "F6030/001B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - BLADES ONLY - Whitewash",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA4MB-B4BL",
+    "brandSku": "KF6010/202A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - Black (M) - Black (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA4MB-B4NA",
+    "brandSku": "KF6010/219A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - Black (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA4MB-B4TK",
+    "brandSku": "KF6010/218A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - Black (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA4WH-B4NA",
+    "brandSku": "KF6010/119A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - White (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA4WH-B4TK",
+    "brandSku": "KF6010/118A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - White (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA4WH-B4WH",
+    "brandSku": "KF6010/101A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - White (M) - White (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA4LMB-B4BL",
+    "brandSku": "KF6011/202A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA4LMB-B4NA",
+    "brandSku": "KF6011/219A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - Black (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA4LMB-B4TK",
+    "brandSku": "KF6011/218A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - Black (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA4LWH-B4NA",
+    "brandSku": "KF6011/119A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - White (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA4LWH-B4TK",
+    "brandSku": "KF6011/118A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - White (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA4LWH-B4WH",
+    "brandSku": "KF6011/101A",
+    "description": "Fanco Sanctuary DC - 70'' (178cm) - White (M) - White (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA26BL-BL",
+    "brandSku": "KF6010/202B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - Black (M) - Black (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA26BL-NA",
+    "brandSku": "KF6010/219B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - Black (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA26BL-TK",
+    "brandSku": "KF6010/218B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - Black (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA26WH-NA",
+    "brandSku": "KF6010/119B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - White (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA26WH-TK",
+    "brandSku": "KF6010/118B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - White (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA26WH-WH",
+    "brandSku": "KF6010/101B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - White (M) - Whitewash (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA26LBL-BL",
+    "brandSku": "KF6011/202B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA26LBL-NA",
+    "brandSku": "KF6011/219B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - Black (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA26LBL-TK",
+    "brandSku": "KF6011/218B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - Black (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA26LWH-NA",
+    "brandSku": "KF6011/119B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - White (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA26LWH-TK",
+    "brandSku": "KF6011/118B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - White (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA26LWH-WH",
+    "brandSku": "KF6011/101B",
+    "description": "Fanco Sanctuary v2 DC - 70'' (178cm) - White (M) - Whitewash (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSAMB-B5BL",
+    "brandSku": "KF6020/202A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - Black (M) - Black (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSAMB-B5NA",
+    "brandSku": "KF6020/219A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - Black (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSAMB-B5TK",
+    "brandSku": "KF6020/218A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - Black (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSAWH-B5NA",
+    "brandSku": "KF6020/119A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - White (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSAWH-B5TK",
+    "brandSku": "KF6020/118A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - White (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSAWH-B5WH",
+    "brandSku": "KF6020/101A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - White (M) - White (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSALMB-B5BL",
+    "brandSku": "KF6021/202A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSALMB-B5NA",
+    "brandSku": "KF6021/219A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - Black (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSALMB-B5TK",
+    "brandSku": "KF6021/218A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - Black (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSALWH-B5NA",
+    "brandSku": "KF6021/119A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - White (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSALWH-B5TK",
+    "brandSku": "KF6021/118A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - White (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSALWH-B5WH",
+    "brandSku": "KF6021/101A",
+    "description": "Fanco Sanctuary DC - 86'' (218cm) - White (M) - White (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA28BL-BL",
+    "brandSku": "KF6020/202B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - Black (M) - Black (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA28BL-NA",
+    "brandSku": "KF6020/219B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - Black (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA28BL-TK",
+    "brandSku": "KF6020/218B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - Black (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA28WH-NA",
+    "brandSku": "KF6020/119B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - White (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA28WH-TK",
+    "brandSku": "KF6020/118B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - White (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA28WH-WH",
+    "brandSku": "KF6020/101B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - White (M) - Whitewash (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA28LBL-BL",
+    "brandSku": "KF6021/202B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA28LBL-NA",
+    "brandSku": "KF6021/219B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - Black (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA28LBL-TK",
+    "brandSku": "KF6021/218B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - Black (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA28LWH-NA",
+    "brandSku": "KF6021/119B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - White (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA28LWH-TK",
+    "brandSku": "KF6021/118B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - White (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA28LWH-WH",
+    "brandSku": "KF6021/101B",
+    "description": "Fanco Sanctuary v2 DC - 86'' (218cm) - White (M) - Whitewash (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSAMB-B6BL",
+    "brandSku": "KF6030/202A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - Black (M) - Black (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSAMB-B6NA",
+    "brandSku": "KF6030/219A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - Black (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSAMB-B6TK",
+    "brandSku": "KF6030/218A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - Black (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSAWH-B6NA",
+    "brandSku": "KF6030/119A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - White (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSAWH-B6TK",
+    "brandSku": "KF6030/118A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - White (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSAWH-B6WH",
+    "brandSku": "KF6030/101A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - White (M) - White (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSALMB-B6BL",
+    "brandSku": "KF6031/202A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSALMB-B6NA",
+    "brandSku": "KF6031/219A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - Black (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSALMB-B6TK",
+    "brandSku": "KF6031/218A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - Black (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSALWH-B6NA",
+    "brandSku": "KF6031/119A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - White (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSALWH-B6TK",
+    "brandSku": "KF6031/118A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - White (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSALWH-B6WH",
+    "brandSku": "KF6031/101A",
+    "description": "Fanco Sanctuary DC - 92'' (234cm) - White (M) - White (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.0.pdf"
+  },
+  {
+    "sku": "W-CFFCSA29BL-BL",
+    "brandSku": "KF6030/202B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - Black (M) - Black (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA29BL-NA",
+    "brandSku": "KF6030/219B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - Black (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA29BL-TK",
+    "brandSku": "KF6030/218B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - Black (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA29WH-NA",
+    "brandSku": "KF6030/119B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - White (M) - Natural (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA29WH-TK",
+    "brandSku": "KF6030/118B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - White (M) - Teak (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA29WH-WH",
+    "brandSku": "KF6030/101B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - White (M) - Whitewash (B)",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA29LBL-BL",
+    "brandSku": "KF6031/202B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA29LBL-NA",
+    "brandSku": "KF6031/219B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - Black (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA29LBL-TK",
+    "brandSku": "KF6031/218B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - Black (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA29LWH-NA",
+    "brandSku": "KF6031/119B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - White (M) - Natural (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA29LWH-TK",
+    "brandSku": "KF6031/118B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - White (M) - Teak (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "W-CFFCSA29LWH-WH",
+    "brandSku": "KF6031/101B",
+    "description": "Fanco Sanctuary v2 DC - 92'' (234cm) - White (M) - Whitewash (B) - CCT LED",
+    "family": "Sanctuary DC",
+    "manualVersion": "3.3",
+    "fileName": "fanco-sanctuary-dc-manual-v3.3.pdf"
+  },
+  {
+    "sku": "CFFCEM4BL",
+    "brandSku": "F4050/202A",
+    "description": "Fanco Eco Motion DC - 55\" (140cm) - Black - Wall Control",
+    "family": "Eco Motion DC",
+    "manualVersion": "1.2",
+    "fileName": "fanco-eco-motion-dc-manual-v1.2.pdf"
+  },
+  {
+    "sku": "CFFCEM4WH",
+    "brandSku": "F4050/101A",
+    "description": "Fanco Eco Motion DC - 55\" (140cm) - White - Wall Control",
+    "family": "Eco Motion DC",
+    "manualVersion": "1.2",
+    "fileName": "fanco-eco-motion-dc-manual-v1.2.pdf"
+  },
+  {
+    "sku": "CCFCWC1",
+    "brandSku": "F0010/000A",
+    "description": "Fanco DC Wall Controller - Suits Select Fanco Fans Only - No Light Versions Only",
+    "family": "DC Wall Controller",
+    "manualVersion": "2.1",
+    "fileName": "fanco-dc-wall-controller-manual-v2.1.pdf"
+  },
+  {
+    "sku": "CCFCWC2",
+    "brandSku": "F9901/000A",
+    "description": "Fanco DC Wall Controller - Suits Select Fanco Fans Only",
+    "family": "Wall Control F",
+    "manualVersion": "1",
+    "fileName": "fanco-wall-control-f-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CCCLWC1",
+    "brandSku": "C9951/000A",
+    "description": "Claro DC Wall Controller - Suits Select Claro Fans Only",
+    "family": "Wall Control C",
+    "manualVersion": "1.1",
+    "fileName": "claro-wall-control-c-manual-v1.1.pdf"
+  },
+  {
+    "sku": "FCCCFSWF1",
+    "brandSku": "KF9990/000A",
+    "description": "Fanco SMART Module - Suits Select Fanco Fans Only",
+    "family": "WiFi Module",
+    "manualVersion": "2",
+    "fileName": "fanco-wifi-module-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CLCCFSWF1",
+    "brandSku": "KC9990/000A",
+    "description": "Claro SMART Connect - Suits Select Claro Fans Only",
+    "family": "WiFi Module",
+    "manualVersion": "1",
+    "fileName": "claro-wifi-module-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CFASCO3WH",
+    "brandSku": "n/a",
+    "description": "Airstyle Cooler 132cm (52\") - White",
+    "family": "Airstyle Cooler DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-airstyle-cooler-dc-manual.pdf"
+  },
+  {
+    "sku": "CFASCO3LDWH",
+    "brandSku": "n/a",
+    "description": "Airstyle Cooler 132cm (52\") - White with LED Light",
+    "family": "Airstyle Cooler DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-airstyle-cooler-dc-manual.pdf"
+  },
+  {
+    "sku": "CFFCUID13BL",
+    "brandSku": "F5000/202A",
+    "description": "Fanco Urban-iD DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Urban-iD DC",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-id-dc-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CFFCUID13WH",
+    "brandSku": "F5000/101A",
+    "description": "Fanco Urban-iD DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Urban-iD DC",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-id-dc-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CFFCUID13LBL",
+    "brandSku": "F5001/202A",
+    "description": "Fanco Urban-iD DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Urban-iD DC",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-id-dc-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CFFCUID13LWH",
+    "brandSku": "F5001/101A",
+    "description": "Fanco Urban-iD DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Urban-iD DC",
+    "manualVersion": "1",
+    "fileName": "fanco-urban-id-dc-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CFFCFL13BL",
+    "brandSku": "F0150/202A",
+    "description": "Fanco Flow DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Flow DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-flow-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CFFCFL13WH",
+    "brandSku": "F0150/101A",
+    "description": "Fanco Flow DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Flow DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-flow-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CLFCFL1BL",
+    "brandSku": "F0151/200A",
+    "description": "Fanco Flow DC - Light Kit - Black - CCT LED",
+    "family": "Flow DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-flow-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CLFCFL1WH",
+    "brandSku": "F0151/100A",
+    "description": "Fanco Flow DC - Light Kit - White - CCT LED",
+    "family": "Flow DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-flow-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "CFFCFL23BL",
+    "brandSku": "F0150/202B",
+    "description": "Fanco Flow v2 DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Flow DC",
+    "manualVersion": "2",
+    "fileName": "fanco-flow-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCFL23WH",
+    "brandSku": "F0150/101B",
+    "description": "Fanco Flow v2 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Flow DC",
+    "manualVersion": "2",
+    "fileName": "fanco-flow-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CLFCFL2BL",
+    "brandSku": "F0151/200B",
+    "description": "Fanco Flow v2 DC - Light Kit - Black - CCT LED",
+    "family": "Flow DC",
+    "manualVersion": "2",
+    "fileName": "fanco-flow-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CLFCFL2WH",
+    "brandSku": "F0151/100B",
+    "description": "Fanco Flow v2 DC - Light Kit - White - CCT LED",
+    "family": "Flow DC",
+    "manualVersion": "2",
+    "fileName": "fanco-flow-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "W-CFFCFL13L-BL",
+    "brandSku": "KF0151/202A",
+    "description": "Fanco Flow DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Flow DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-flow-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "W-CFFCFL13L-WH",
+    "brandSku": "KF0151/101A",
+    "description": "Fanco Flow DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Flow DC",
+    "manualVersion": "1.1",
+    "fileName": "fanco-flow-dc-manual-v1.1.pdf"
+  },
+  {
+    "sku": "W-CFFCFL23L-BL",
+    "brandSku": "KF0151/202B",
+    "description": "Fanco Flow v2 DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Flow DC",
+    "manualVersion": "2",
+    "fileName": "fanco-flow-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "W-CFFCFL23L-WH",
+    "brandSku": "KF0151/101B",
+    "description": "Fanco Flow v2 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Flow DC",
+    "manualVersion": "2",
+    "fileName": "fanco-flow-dc-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCEGA12EUNA",
+    "brandSku": "F2200/619A",
+    "description": "Fanco Gaia DC EarthFirst - 48'' (122cm) - Ecru (M) - Natural (B) - FSC Timber Blades",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "CFFCEGA13EUNA",
+    "brandSku": "F2210/619A",
+    "description": "Fanco Gaia DC EarthFirst - 54'' (137cm) - Ecru (M) - Natural (B) - FSC Timber Blades",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "CFFCEGA22EUNA",
+    "brandSku": "F2200/619B",
+    "description": "Fanco Gaia v2 DC EarthFirst - 48'' (122cm) - Ecru (M) - Natural (B) - FSC Timber Blades",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCEGA23EUNA",
+    "brandSku": "F2210/619B",
+    "description": "Fanco Gaia v2 DC EarthFirst - 54'' (137cm) - Ecru (M) - Natural (B) - FSC Timber Blades",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCEGA12LEUNA",
+    "brandSku": "F2201/619A",
+    "description": "Fanco Gaia DC EarthFirst - 48'' (122cm) - Ecru (M) - Natural (B) - FSC Timber Blades - Light Adaptable",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "CFFCEGA13LEUNA",
+    "brandSku": "F2211/619A",
+    "description": "Fanco Gaia DC EarthFirst - 54'' (137cm) - Ecru (M) - Natural (B) - FSC Timber Blades - Light Adaptable",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "CFFCEGA22LEUNA",
+    "brandSku": "F2201/619B",
+    "description": "Fanco Gaia v2 DC EarthFirst - 48'' (122cm) - Ecru (M) - Natural (B) - FSC Timber Blades - Light Adaptable",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCEGA23LEUNA",
+    "brandSku": "F2211/619B",
+    "description": "Fanco Gaia v2 DC EarthFirst - 54'' (137cm) - Ecru (M) - Natural (B) - FSC Timber Blades - Light Adaptable",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CLFCEGA1",
+    "brandSku": "F2231/600A",
+    "description": "Fanco Gaia DC EarthFirst - Light Kit - Ecru - CCT LED",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "CLFCEGA21",
+    "brandSku": "F2231/600B",
+    "description": "Fanco Gaia v2 DC EarthFirst - Light Kit - Ecru - CCT LED",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v2.0.pdf"
+  },
+  {
+    "sku": "W-CFFCEGA12LEUNA-CCT",
+    "brandSku": "KF2201/619A",
+    "description": "Fanco Gaia DC EarthFirst - 48'' (122cm) - Ecru (M) - Natural (B) - CCT LED - FSC Timber Blades",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "W-CFFCEGA13LEUNA-CCT",
+    "brandSku": "KF2211/619A",
+    "description": "Fanco Gaia DC EarthFirst - 54'' (137cm) - Ecru (M) - Natural (B) - CCT LED - FSC Timber Blades",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "W-CFFCEGA22LEUNA-CCT",
+    "brandSku": "KF2201/619B",
+    "description": "Fanco Gaia v2 DC EarthFirst - 48'' (122cm) - Ecru (M) - Natural (B) - CCT LED - FSC Timber Blades",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v2.0.pdf"
+  },
+  {
+    "sku": "W-CFFCEGA23LEUNA-CCT",
+    "brandSku": "KF2211/619B",
+    "description": "Fanco Gaia v2 DC EarthFirst - 54'' (137cm) - Ecru (M) - Natural (B) - CCT LED - FSC Timber Blades",
+    "family": "Gaia DC EarthFirst",
+    "manualVersion": "2",
+    "fileName": "fanco-gaia-dc-earthfirst-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCEWY13EUNA",
+    "brandSku": "F2310/619A",
+    "description": "Fanco Wynd DC EarthFirst - 52'' (132cm) - Ecru (M) - Natural (B) - FSC Timber Blades",
+    "family": "Wynd DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-wynd-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "CFFCEWY15EUNA",
+    "brandSku": "F2320/619A",
+    "description": "Fanco Wynd DC EarthFirst - 60'' (152cm) - Ecru (M) - Natural (B) - FSC Timber Blades",
+    "family": "Wynd DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-wynd-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "CFFCEWY23EUNA",
+    "brandSku": "F2310/619B",
+    "description": "Fanco Wynd v2 DC EarthFirst - 52'' (132cm) - Ecru (M) - Natural (B) - FSC Timber Blades",
+    "family": "Wynd DC EarthFirst",
+    "manualVersion": "2",
+    "fileName": "fanco-wynd-dc-earthfirst-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCEWY13LEUNA",
+    "brandSku": "F2311/619A",
+    "description": "Fanco Wynd DC EarthFirst - 52'' (132cm) - Ecru (M) - Natural (B) - FSC Timber Blades - Light Adaptable",
+    "family": "Wynd DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-wynd-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "CFFCEWY15LEUNA",
+    "brandSku": "F2321/619A",
+    "description": "Fanco Wynd DC EarthFirst - 60'' (152cm) - Ecru (M) - Natural (B) - FSC Timber Blades - Light Adaptable",
+    "family": "Wynd DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-wynd-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "CFFCEWY23LEUNA",
+    "brandSku": "F2311/619B",
+    "description": "Fanco Wynd v2 DC EarthFirst - 52'' (132cm) - Ecru (M) - Natural (B) - FSC Timber Blades - Light Adaptable",
+    "family": "Wynd DC EarthFirst",
+    "manualVersion": "2",
+    "fileName": "fanco-wynd-dc-earthfirst-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CLFCEWY12",
+    "brandSku": "F2331/600A",
+    "description": "Fanco Wynd DC EarthFirst - Light Kit - Ecru - CCT LED - Suits 52\" ONLY",
+    "family": "Wynd DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-wynd-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "CLFCEWY13",
+    "brandSku": "F2341/600A",
+    "description": "Fanco Wynd DC EarthFirst - Light Kit - Ecru - CCT LED - Suits 60\" ONLY",
+    "family": "Wynd DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-wynd-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "CLFCEWY22",
+    "brandSku": "F2331/600B",
+    "description": "Fanco Wynd v2 DC EarthFirst - Light Kit - Ecru - CCT LED - Suits v2 ONLY",
+    "family": "Wynd DC EarthFirst",
+    "manualVersion": "2",
+    "fileName": "fanco-wynd-dc-earthfirst-manual-v2.0.pdf"
+  },
+  {
+    "sku": "W-CFFCEWY13LEUNA-CCT",
+    "brandSku": "KF2311/619A",
+    "description": "Fanco Wynd DC EarthFirst - 52'' (132cm) - Ecru (M) - Natural (B) - CCT LED - FSC Timber Blades",
+    "family": "Wynd DC EarthFirst",
+    "manualVersion": "1.2",
+    "fileName": "fanco-wynd-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "W-CFFCEWY15LEUNA-CCT",
+    "brandSku": "KF2321/619A",
+    "description": "Fanco Wynd DC EarthFirst - 60'' (152cm) - Ecru (M) - Natural (B) - CCT LED - FSC Timber Blades",
+    "family": "`",
+    "manualVersion": "1.2",
+    "fileName": "fanco-wynd-dc-earthfirst-manual-v1.2.pdf"
+  },
+  {
+    "sku": "W-CFFCEWY23LEUNA-CCT",
+    "brandSku": "KF2311/619B",
+    "description": "Fanco Wynd v2 DC EarthFirst - 52'' (132cm) - Ecru (M) - Natural (B) - CCT LED - FSC Timber Blades",
+    "family": "Wynd DC EarthFirst",
+    "manualVersion": "2",
+    "fileName": "fanco-wynd-dc-earthfirst-manual-v2.0.pdf"
+  },
+  {
+    "sku": "CFFCAR14WHNA",
+    "brandSku": "F0200/121A",
+    "description": "Fanco Arcus DC - 56'' (142cm) - White (M) - Beechwood (B)",
+    "family": "Arcus DC",
+    "manualVersion": "1",
+    "fileName": "fanco-arcus-dc-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CFFCAR14WH",
+    "brandSku": "F0200/101A",
+    "description": "Fanco Arcus DC - 56'' (142cm) - White (M) - White (B)",
+    "family": "Arcus DC",
+    "manualVersion": "1",
+    "fileName": "fanco-arcus-dc-manual-v1.0.pdf"
+  },
+  {
+    "sku": "CLFCAR14WH",
+    "brandSku": "F0201/101A",
+    "description": "Fanco Arcus DC - Light Kit - White - CCT LED",
+    "family": "Arcus DC",
+    "manualVersion": "1",
+    "fileName": "fanco-arcus-dc-manual-v1.0.pdf"
+  },
+  {
+    "sku": "W-CFFCAR15WHNA-CCT",
+    "brandSku": "KF0201/121A",
+    "description": "Fanco Arcus DC - 56'' (142cm) - White (M) - Beechwood (B) - CCT LED",
+    "family": "Arcus DC",
+    "manualVersion": "1",
+    "fileName": "fanco-arcus-dc-manual-v1.0.pdf"
+  },
+  {
+    "sku": "W-CFFCAR15WH-CCT",
+    "brandSku": "KF0201/101A",
+    "description": "Fanco Arcus DC - 56'' (142cm) - White (M) - White (B) - CCT LED",
+    "family": "Arcus DC",
+    "manualVersion": "1",
+    "fileName": "fanco-arcus-dc-manual-v1.0.pdf"
+  }
+]
