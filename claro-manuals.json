@@ -1,0 +1,1901 @@
+[
+  {
+    "brand": "Claro",
+    "sku": "CCCLWC1",
+    "brandSku": "C9951/000A",
+    "description": "Claro DC Wall Controller - Suits Select Claro Fans Only",
+    "family": "Wall Control C",
+    "manualVersion": "1.1",
+    "fileName": "claro-wall-control-c-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CLCCFSWF1",
+    "brandSku": "KC9990/000A",
+    "description": "Claro SMART Connect - Suits Select Claro Fans Only",
+    "family": "WiFi Module",
+    "manualVersion": "1.0",
+    "fileName": "claro-wifi-module-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLMI1LWH",
+    "brandSku": "C0001/101A",
+    "description": "Claro Mini DC - 28'' (71cm) - White (M) - White (B) - CCT LED",
+    "family": "Mini DC",
+    "manualVersion": "0.2",
+    "fileName": "claro-mini-dc-manual-v0.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLMI21LWH",
+    "brandSku": "C0001/101B",
+    "description": "Claro Mini DC - 28'' (71cm) - White (M) - White (B) - Dimmable CCT LED",
+    "family": "Mini DC",
+    "manualVersion": "0.2",
+    "fileName": "claro-mini-dc-manual-v0.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLMI31LWH",
+    "brandSku": "C0001/101C",
+    "description": "Claro Mini DC v3 - 28'' (71cm) - White (M) - White (B) - CCT LED",
+    "family": "Mini DC",
+    "manualVersion": "3.0",
+    "fileName": "claro-mini-dc-manual-v3.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLMI41LWH",
+    "brandSku": "C0001/101D",
+    "description": "Claro Mini v4 DC - 28'' (71cm) - White (M) - White (B) - CCT LED",
+    "family": "Mini DC",
+    "manualVersion": "4.1",
+    "fileName": "claro-mini-dc-manual-v4.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLMI2LWH",
+    "brandSku": "C0101/101A",
+    "description": "Claro Mini DC - 42'' (107cm) - White (M) - White (B) - Dimmable CCT LED",
+    "family": "Mini DC",
+    "manualVersion": "3.0",
+    "fileName": "claro-mini-dc-manual-v3.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL2MBTK",
+    "brandSku": "C1200/218A",
+    "description": "Claro Sleeper DC - 48\" (121cm) - Black Motor - Teak Blades",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL2WH",
+    "brandSku": "C1200/101A",
+    "description": "Claro Sleeper DC - 48\" (121cm) - White Motor - White Blades",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL22WH",
+    "brandSku": "C1200/101B",
+    "description": "Claro Sleeper DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL2LMBTK",
+    "brandSku": "C1201/218A",
+    "description": "Claro Sleeper DC - 48\" (121cm) - Black Motor - Teak Blades - LED Light",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL2LWH",
+    "brandSku": "C1201/101A",
+    "description": "Claro Sleeper DC - 48\" (121cm) - White Motor - White Blades - LED Light",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL22LMBTK",
+    "brandSku": "C1201/218B",
+    "description": "Claro Sleeper DC - 48'' (122cm) - Black (M) - Teak (B) - Dimmable CCT LED",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL22LWH",
+    "brandSku": "C1201/101B",
+    "description": "Claro Sleeper DC - 48'' (122cm) - White (M) - White (B) - Dimmable CCT LED",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL4MBTK",
+    "brandSku": "C1300/218A",
+    "description": "Claro Sleeper DC - 56\" (142cm) - Black Motor - Teak Blades",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL4WH",
+    "brandSku": "C1300/101A",
+    "description": "Claro Sleeper DC - 56\" (142cm) - White Motor - White Blades",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL24MBTK",
+    "brandSku": "C1300/218B",
+    "description": "Claro Sleeper DC - 56'' (142cm) - Black (M) - Teak (B)",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL24WH",
+    "brandSku": "C1300/101B",
+    "description": "Claro Sleeper DC - 56'' (142cm) - White (M) - White (B)",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL4LMBTK",
+    "brandSku": "C1301/218A",
+    "description": "Claro Sleeper DC - 56\" (142cm) - Black Motor - Teak Blades - LED Light",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL4LWH",
+    "brandSku": "C1301/101A",
+    "description": "Claro Sleeper DC - 56\" (142cm) - White Motor - White Blades - LED Light",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL24LMBTK",
+    "brandSku": "C1301/218B",
+    "description": "Claro Sleeper DC - 56'' (142cm) - Black (M) - Teak (B) - Dimmable CCT LED",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSL24LWH",
+    "brandSku": "C1301/101B",
+    "description": "Claro Sleeper DC - 56'' (142cm) - White (M) - White (B) - Dimmable CCT LED",
+    "family": "Sleeper DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-sleeper-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSU2WH",
+    "brandSku": "C2000/101A",
+    "description": "Claro Summer DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Summer DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-summer-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSU2LWH",
+    "brandSku": "C2001/101A",
+    "description": "Claro Summer DC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Summer DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-summer-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSU22WH",
+    "brandSku": "C2000/101B",
+    "description": "Claro Summer v2 DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Summer DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-summer-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSU22LWH",
+    "brandSku": "C2001/101B",
+    "description": "Claro Summer v2 DC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Summer DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-summer-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSU3WH",
+    "brandSku": "C2100/101A",
+    "description": "Claro Summer DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Summer DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-summer-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSU3LWH",
+    "brandSku": "C2101/101A",
+    "description": "Claro Summer DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Summer DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-summer-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSU23WH",
+    "brandSku": "C2100/101B",
+    "description": "Claro Summer v2 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Summer DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-summer-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSU23LWH",
+    "brandSku": "C2101/101B",
+    "description": "Claro Summer v2 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Summer DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-summer-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSU2WHABS",
+    "brandSku": "n/a",
+    "description": "Claro Summer DC - 48\" (121cm) - White - ABS",
+    "family": "Summer DC ABS",
+    "manualVersion": "1.2",
+    "fileName": "claro-summer-dc-abs-manual.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLSU2LWHABS",
+    "brandSku": "n/a",
+    "description": "Claro Summer DC - 48\" (121cm) - White - CCT - ABS",
+    "family": "Summer DC ABS",
+    "manualVersion": "1.2",
+    "fileName": "claro-summer-dc-abs-manual.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH2ACWH",
+    "brandSku": "C3200/101A",
+    "description": "Claro Whisper AC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Whisper AC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-ac-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH2ACLWH",
+    "brandSku": "C3201/101A",
+    "description": "Claro Whisper AC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper AC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-ac-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH22ACWH",
+    "brandSku": "C3200/101B",
+    "description": "Claro Whisper v2 AC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Whisper AC",
+    "manualVersion": "1.3",
+    "fileName": "claro-whisper-ac-manual-v1.3.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH22ACLWH",
+    "brandSku": "C3201/101B",
+    "description": "Claro Whisper v2 AC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper AC",
+    "manualVersion": "1.3",
+    "fileName": "claro-whisper-ac-manual-v1.3.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH32ACWH",
+    "brandSku": "C3200/101C",
+    "description": "Claro Whisper v3 AC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Whisper AC",
+    "manualVersion": "1.5",
+    "fileName": "claro-whisper-ac-manual-v1.5.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH32ACLWH",
+    "brandSku": "C3201/101C",
+    "description": "Claro Whisper v3 AC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper AC",
+    "manualVersion": "1.5",
+    "fileName": "claro-whisper-ac-manual-v1.5.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH2DCBL",
+    "brandSku": "C3000/202A",
+    "description": "Claro Whisper DC - 48\" (121cm) - Black Motor - Black Blades",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH2DCWH",
+    "brandSku": "C3000/101A",
+    "description": "Claro Whisper DC - 48\" (121cm) - White",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH22DCBL",
+    "brandSku": "C3000/202B",
+    "description": "Claro Whisper DC - 48'' (122cm) - Black (M) - Black (B)",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH22DCLO",
+    "brandSku": "C3000/123B",
+    "description": "Claro Whisper DC - 48'' (122cm) - White (M) - Light Oak (B)",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH22DCWH",
+    "brandSku": "C3000/101B",
+    "description": "Claro Whisper DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH2DCLBL",
+    "brandSku": "C3001/202A",
+    "description": "Claro Whisper DC - 48\" (121cm) - Black Motor - Black Blades - LED Light",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH2DCLWH",
+    "brandSku": "C3001/101A",
+    "description": "Claro Whisper DC - 48\" (121cm) - White Motor - White Blades - LED Light",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH22DCLBL",
+    "brandSku": "C3001/202B",
+    "description": "Claro Whisper DC - 48'' (122cm) - Black (M) - Black (B) - Dimmable CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH22DCLLO",
+    "brandSku": "C3001/123B",
+    "description": "Claro Whisper DC - 48'' (122cm) - White (M) - Light Oak (B) - Dimmable CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH22DCLWH",
+    "brandSku": "C3001/101B",
+    "description": "Claro Whisper DC - 48'' (122cm) - White (M) - White (B) - Dimmable CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH32DCBL",
+    "brandSku": "C3000/202C",
+    "description": "Claro Whisper v3 DC - 48'' (122cm) - Black (M) - Black (B)",
+    "family": "Whisper DC",
+    "manualVersion": "3.0",
+    "fileName": "claro-whisper-dc-manual-v3.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH32DCLO",
+    "brandSku": "C3000/123C",
+    "description": "Claro Whisper v3 DC - 48'' (122cm) - White (M) - Light Oak (B)",
+    "family": "Whisper DC",
+    "manualVersion": "3.0",
+    "fileName": "claro-whisper-dc-manual-v3.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH32DCWH",
+    "brandSku": "C3000/101C",
+    "description": "Claro Whisper v3 DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Whisper DC",
+    "manualVersion": "3.0",
+    "fileName": "claro-whisper-dc-manual-v3.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH32DCLBL",
+    "brandSku": "C3001/202C",
+    "description": "Claro Whisper v3 DC - 48'' (122cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "3.0",
+    "fileName": "claro-whisper-dc-manual-v3.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH32DCLLO",
+    "brandSku": "C3001/123C",
+    "description": "Claro Whisper v3 DC - 48'' (122cm) - White (M) - Light Oak (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "3.0",
+    "fileName": "claro-whisper-dc-manual-v3.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH32DCLWH",
+    "brandSku": "C3001/101C",
+    "description": "Claro Whisper v3 DC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "3.0",
+    "fileName": "claro-whisper-dc-manual-v3.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH42DCBL",
+    "brandSku": "C3000/202D",
+    "description": "Claro Whisper v4 DC - 48'' (122cm) - Black (M) - Black (B)",
+    "family": "Whisper DC",
+    "manualVersion": "4.4",
+    "fileName": "claro-whisper-dc-manual-v4.4.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH42DCLO",
+    "brandSku": "C3000/123D",
+    "description": "Claro Whisper v4 DC - 48'' (122cm) - White (M) - Light Oak (B)",
+    "family": "Whisper DC",
+    "manualVersion": "4.4",
+    "fileName": "claro-whisper-dc-manual-v4.4.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH42DCWH",
+    "brandSku": "C3000/101D",
+    "description": "Claro Whisper v4 DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Whisper DC",
+    "manualVersion": "4.4",
+    "fileName": "claro-whisper-dc-manual-v4.4.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH42DCLBL",
+    "brandSku": "C3001/202D",
+    "description": "Claro Whisper v4 DC - 48'' (122cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "4.4",
+    "fileName": "claro-whisper-dc-manual-v4.4.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH42DCLLO",
+    "brandSku": "C3001/123D",
+    "description": "Claro Whisper v4 DC - 48'' (122cm) - White (M) - Light Oak (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "4.4",
+    "fileName": "claro-whisper-dc-manual-v4.4.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH42DCLWH",
+    "brandSku": "C3001/101D",
+    "description": "Claro Whisper v4 DC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "4.4",
+    "fileName": "claro-whisper-dc-manual-v4.4.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH3DCBL",
+    "brandSku": "C3100/202A",
+    "description": "Claro Whisper DC - 52\" (132cm) - Black Motor - Black Blades",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH3DCBLT",
+    "brandSku": "C3100/206A",
+    "description": "Claro Whisper DC - 52\" (132cm) - Black Motor - Timber Look Blades",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH3DCWH",
+    "brandSku": "C3100/101A",
+    "description": "Claro Whisper DC - 52\" (132cm) - White Motor - White Blades",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH23DCBL",
+    "brandSku": "C3100/202B",
+    "description": "Claro Whisper DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH23DCWH",
+    "brandSku": "C3100/101B",
+    "description": "Claro Whisper DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH3DCLBL",
+    "brandSku": "C3101/202A",
+    "description": "Claro Whisper DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH3DCLBLT",
+    "brandSku": "C3101/206A",
+    "description": "Claro Whisper DC - 52'' (132cm) - Black (M) - Merbau (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH3DCLWH",
+    "brandSku": "C3101/101A",
+    "description": "Claro Whisper DC - 52\" (132cm) - White Motor - White Blades - LED Light",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH23DCLBL",
+    "brandSku": "C3101/202B",
+    "description": "Claro Whisper DC - 52'' (132cm) - Black (M) - Black (B) - Dimmable CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH23DCLWH",
+    "brandSku": "C3101/101B",
+    "description": "Claro Whisper DC - 52'' (132cm) - White (M) - White (B) - Dimmable CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH33DCWH",
+    "brandSku": "C3100/101C",
+    "description": "Claro Whisper v3 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Whisper DC",
+    "manualVersion": "3.0",
+    "fileName": "claro-whisper-dc-manual-v3.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH33DCLWH",
+    "brandSku": "C3101/101C",
+    "description": "Claro Whisper v3 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "3.0",
+    "fileName": "claro-whisper-dc-manual-v3.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH43DCWH",
+    "brandSku": "C3100/101D",
+    "description": "Claro Whisper v4 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Whisper DC",
+    "manualVersion": "4.4",
+    "fileName": "claro-whisper-dc-manual-v4.4.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH43DCLWH",
+    "brandSku": "C3101/101D",
+    "description": "Claro Whisper v4 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "4.4",
+    "fileName": "claro-whisper-dc-manual-v4.4.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH5DCBL",
+    "brandSku": "C3110/202A",
+    "description": "Claro Whisper DC - 58'' (147cm) - Black (M) - Black (B)",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH5DCWH",
+    "brandSku": "C3110/101A",
+    "description": "Claro Whisper DC - 58'' (147cm) - White (M) - White (B)",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH5DCLBL",
+    "brandSku": "C3111/202A",
+    "description": "Claro Whisper DC - 58'' (147cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH5DCLWH",
+    "brandSku": "C3111/101A",
+    "description": "Claro Whisper DC - 58'' (147cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "1.2",
+    "fileName": "claro-whisper-dc-manual-v1.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH25DCBL",
+    "brandSku": "C3110/202B",
+    "description": "Claro Whisper v2 DC - 58'' (147cm) - Black (M) - Black (B)",
+    "family": "Whisper DC",
+    "manualVersion": "3.0",
+    "fileName": "claro-whisper-dc-manual-v3.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH25DCWH",
+    "brandSku": "C3110/101B",
+    "description": "Claro Whisper v2 DC - 58'' (147cm) - White (M) - White (B)",
+    "family": "Whisper DC",
+    "manualVersion": "3.0",
+    "fileName": "claro-whisper-dc-manual-v3.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH25DCLWH",
+    "brandSku": "C3111/101B",
+    "description": "Claro Whisper v2 DC - 58'' (147cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "3.0",
+    "fileName": "claro-whisper-dc-manual-v3.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH35DCBL",
+    "brandSku": "C3110/202C",
+    "description": "Claro Whisper v3 DC - 58'' (147cm) - Black (M) - Black (B)",
+    "family": "Whisper DC",
+    "manualVersion": "4.4",
+    "fileName": "claro-whisper-dc-manual-v4.4.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH35DCWH",
+    "brandSku": "C3110/101C",
+    "description": "Claro Whisper v3 DC - 58'' (147cm) - White (M) - White (B)",
+    "family": "Whisper DC",
+    "manualVersion": "4.4",
+    "fileName": "claro-whisper-dc-manual-v4.4.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWH35DCLWH",
+    "brandSku": "C3111/101C",
+    "description": "Claro Whisper v3 DC - 58'' (147cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper DC",
+    "manualVersion": "4.4",
+    "fileName": "claro-whisper-dc-manual-v4.4.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLDE3WH",
+    "brandSku": "C4000/101A",
+    "description": "Claro Designer DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Designer DC",
+    "manualVersion": "0.1",
+    "fileName": "claro-designer-dc-manual-v0.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLDE3BL",
+    "brandSku": "C4000/202A",
+    "description": "Claro Designer DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Designer DC",
+    "manualVersion": "0.1",
+    "fileName": "claro-designer-dc-manual-v0.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLDE3LWH",
+    "brandSku": "C4001/101A",
+    "description": "Claro Designer DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Designer DC",
+    "manualVersion": "0.1",
+    "fileName": "claro-designer-dc-manual-v0.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLDE3LBL",
+    "brandSku": "C4001/202A",
+    "description": "Claro Designer DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Designer DC",
+    "manualVersion": "0.1",
+    "fileName": "claro-designer-dc-manual-v0.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLDE23WH",
+    "brandSku": "C4000/101B",
+    "description": "Claro Designer v2 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Designer DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-designer-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLDE23BL",
+    "brandSku": "C4000/202B",
+    "description": "Claro Designer v2 DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Designer DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-designer-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLDE23LWH",
+    "brandSku": "C4001/101B",
+    "description": "Claro Designer v2 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Designer DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-designer-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLDE23LBL",
+    "brandSku": "C4001/202B",
+    "description": "Claro Designer v2 DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Designer DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-designer-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL3BL",
+    "brandSku": "C4500/202A",
+    "description": "Claro Glider DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Glider DC",
+    "manualVersion": "0.2",
+    "fileName": "claro-glider-dc-manual-v0.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL3WH",
+    "brandSku": "C4500/101A",
+    "description": "Claro Glider DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Glider DC",
+    "manualVersion": "0.2",
+    "fileName": "claro-glider-dc-manual-v0.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL3LBL",
+    "brandSku": "C4501/202A",
+    "description": "Claro Glider DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Glider DC",
+    "manualVersion": "0.2",
+    "fileName": "claro-glider-dc-manual-v0.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL3LWH",
+    "brandSku": "C4501/101A",
+    "description": "Claro Glider DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Glider DC",
+    "manualVersion": "0.2",
+    "fileName": "claro-glider-dc-manual-v0.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL23BL",
+    "brandSku": "C4500/202B",
+    "description": "Claro Glider v2 DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Glider DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-glider-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL23WH",
+    "brandSku": "C4500/101B",
+    "description": "Claro Glider v2 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Glider DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-glider-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL23LBL",
+    "brandSku": "C4501/202B",
+    "description": "Claro Glider v2 DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Glider DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-glider-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL23LWH",
+    "brandSku": "C4501/101B",
+    "description": "Claro Glider v2 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Glider DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-glider-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL33BL",
+    "brandSku": "C4500/202C",
+    "description": "Claro Glider v3 DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Glider DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-glider-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL33WH",
+    "brandSku": "C4500/101C",
+    "description": "Claro Glider v3 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Glider DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-glider-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "W-CFCLGL33BL-CCT",
+    "brandSku": "KC4501/202C",
+    "description": "Claro Glider v3 DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Glider DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-glider-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL33LWH",
+    "brandSku": "C4501/101C",
+    "description": "Claro Glider v3 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Glider DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-glider-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL15BL",
+    "brandSku": "C4510/202A",
+    "description": "Claro Glider DC - 60'' (152cm) - Black (M) - Black (B)",
+    "family": "Glider DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-glider-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL15WH",
+    "brandSku": "C4510/101A",
+    "description": "Claro Glider DC - 60'' (152cm) - White (M) - White (B)",
+    "family": "Glider DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-glider-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL15LBL",
+    "brandSku": "C4511/202A",
+    "description": "Claro Glider DC - 60'' (152cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Glider DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-glider-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL15LWH",
+    "brandSku": "C4511/101A",
+    "description": "Claro Glider DC - 60'' (152cm) - White (M) - White (B) - CCT LED",
+    "family": "Glider DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-glider-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL25BL",
+    "brandSku": "C4510/202B",
+    "description": "Claro Glider v2 DC - 60'' (152cm) - Black (M) - Black (B)",
+    "family": "Glider DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-glider-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL25WH",
+    "brandSku": "C4510/101B",
+    "description": "Claro Glider v2 DC - 60'' (152cm) - White (M) - White (B)",
+    "family": "Glider DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-glider-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "W-CFCLGL25BL-CCT",
+    "brandSku": "KC4511/202B",
+    "description": "Claro Glider v2 DC - 60'' (152cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Glider DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-glider-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGL25LWH",
+    "brandSku": "C4511/101B",
+    "description": "Claro Glider v2 DC - 60'' (152cm) - White (M) - White (B) - CCT LED",
+    "family": "Glider DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-glider-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CLCLGL31LBL",
+    "brandSku": "C4521/202C",
+    "description": "Claro Glider - Light Kit - Black (M) - Black (B) - CCT LED",
+    "family": "Glider DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-glider-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CLCLGL31LWH",
+    "brandSku": "C4521/101C",
+    "description": "Claro Glider - Light Kit - White (M) - White (B) - CCT LED",
+    "family": "Glider DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-glider-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP1WH",
+    "brandSku": "C5000/101A",
+    "description": "Claro Whisper Low Profile DC - 44'' (112cm) - White (M) - White (B)",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-low-profile-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP1LWH",
+    "brandSku": "C5001/101A",
+    "description": "Claro Whisper Low Profile DC - 44'' (112cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-low-profile-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP21WH",
+    "brandSku": "C5000/101B",
+    "description": "Claro Whisper Low Profile v2 DC - 44'' (112cm) - White (M) - White (B)",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-whisper-low-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP21LWH",
+    "brandSku": "C5001/101B",
+    "description": "Claro Whisper Low Profile v2 DC - 44'' (112cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-whisper-low-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP31WH",
+    "brandSku": "C5000/101C",
+    "description": "Claro Whisper Low Profile v3 DC - 44'' (112cm) - White (M) - White (B)",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "3.2",
+    "fileName": "claro-whisper-low-profile-dc-manual-v3.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP31WHLT",
+    "brandSku": "C5000/124C",
+    "description": "Claro Whisper Low Profile v3 DC - 44'' (112cm) - White (M) - Light Timber (B)",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "3.2",
+    "fileName": "claro-whisper-low-profile-dc-manual-v3.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP31LWH",
+    "brandSku": "C5001/101C",
+    "description": "Claro Whisper Low Profile v3 DC - 44'' (112cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "3.2",
+    "fileName": "claro-whisper-low-profile-dc-manual-v3.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP31LWHLT",
+    "brandSku": "C5001/124C",
+    "description": "Claro Whisper Low Profile v3 DC - 44'' (112cm) - White (M) - Light Timber (B) - CCT LED",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "3.2",
+    "fileName": "claro-whisper-low-profile-dc-manual-v3.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP3WH",
+    "brandSku": "C5020/101A",
+    "description": "Claro Whisper Low Profile DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-low-profile-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP3LWH",
+    "brandSku": "C5021/101A",
+    "description": "Claro Whisper Low Profile DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-low-profile-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP23WH",
+    "brandSku": "C5020/101B",
+    "description": "Claro Whisper Low Profile v2 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-whisper-low-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP23LWH",
+    "brandSku": "C5021/101B",
+    "description": "Claro Whisper Low Profile v2 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-whisper-low-profile-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP33WH",
+    "brandSku": "C5020/101C",
+    "description": "Claro Whisper Low Profile v3 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "3.2",
+    "fileName": "claro-whisper-low-profile-dc-manual-v3.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP33WHLT",
+    "brandSku": "C5020/124C",
+    "description": "Claro Whisper Low Profile v3 DC - 52'' (132cm) - White (M) - Light Timber (B)",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "3.2",
+    "fileName": "claro-whisper-low-profile-dc-manual-v3.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP33LWH",
+    "brandSku": "C5021/101C",
+    "description": "Claro Whisper Low Profile v3 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "3.2",
+    "fileName": "claro-whisper-low-profile-dc-manual-v3.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLLP33LWHLT",
+    "brandSku": "C5021/124C",
+    "description": "Claro Whisper Low Profile v3 DC - 52'' (132cm) - White (M) - Light Timber (B) - CCT LED",
+    "family": "Whisper Low Profile DC",
+    "manualVersion": "3.2",
+    "fileName": "claro-whisper-low-profile-dc-manual-v3.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLCOR3WH",
+    "brandSku": "C0050/101A",
+    "description": "Claro Cooler AC - 52\" (132cm) - White (M) - White (B) - With Remote",
+    "family": "Cooler AC",
+    "manualVersion": "1.1",
+    "fileName": "claro-cooler-ac-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLCOR3LWH",
+    "brandSku": "C0051/101A",
+    "description": "Claro Cooler AC - 52\" (132cm) - White (M) - White (B) - CCT LED - With Remote",
+    "family": "Cooler AC",
+    "manualVersion": "1.1",
+    "fileName": "claro-cooler-ac-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLCOR23LWH",
+    "brandSku": "C0051/101B",
+    "description": "Claro Cooler AC - 52\" (132cm) - White (M) - White (B) - CCT LED - With Remote",
+    "family": "Cooler AC",
+    "manualVersion": "1.1",
+    "fileName": "claro-cooler-ac-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLCOW3WH",
+    "brandSku": "C0060/101A",
+    "description": "Claro Cooler AC - 52\" (132cm) - White (M) - White (B) - With Wall Control",
+    "family": "Cooler AC",
+    "manualVersion": "1.1",
+    "fileName": "claro-cooler-ac-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLCOW3LWH",
+    "brandSku": "C0061/101A",
+    "description": "Claro Cooler AC - 52\" (132cm) - White (M) - White (B) - CCT LED - With Wall Control",
+    "family": "Cooler AC",
+    "manualVersion": "1.1",
+    "fileName": "claro-cooler-ac-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLCOR33WH",
+    "brandSku": "C0050/101C",
+    "description": "Claro Essentials Cooler AC - 52'' (132cm) - White (M) - White (B) - Remote Control",
+    "family": "Cooler AC",
+    "manualVersion": "0.1",
+    "fileName": "claro-essentials-cooler-ac-manual-v0.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLCOR33LWH",
+    "brandSku": "C0051/101C",
+    "description": "Claro Essentials Cooler AC - 52'' (132cm) - White (M) - White (B) - CCT LED - Remote Control",
+    "family": "Cooler AC",
+    "manualVersion": "0.1",
+    "fileName": "claro-essentials-cooler-ac-manual-v0.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLCOW23WH",
+    "brandSku": "C0060/101B",
+    "description": "Claro Essentials Cooler AC - 52'' (132cm) - White (M) - White (B) - Wall Control",
+    "family": "Cooler AC",
+    "manualVersion": "0.1",
+    "fileName": "claro-essentials-cooler-ac-manual-v0.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLCOW23LWH",
+    "brandSku": "C0061/101B",
+    "description": "Claro Essentials Cooler AC - 52'' (132cm) - White (M) - White (B) - CCT LED - Wall Control",
+    "family": "Cooler AC",
+    "manualVersion": "0.1",
+    "fileName": "claro-essentials-cooler-ac-manual-v0.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLDR13WH",
+    "brandSku": "C6010/101A",
+    "description": "Claro Dreamer DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Dreamer DC",
+    "manualVersion": "1.3",
+    "fileName": "claro-dreamer-dc-manual-v1.3.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLDR13WHLT",
+    "brandSku": "C6010/124A",
+    "description": "Claro Dreamer DC - 52'' (132cm) - White (M) - Light Timber (B)",
+    "family": "Dreamer DC",
+    "manualVersion": "1.3",
+    "fileName": "claro-dreamer-dc-manual-v1.3.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLDR13LWH",
+    "brandSku": "C6011/101A",
+    "description": "Claro Dreamer DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Dreamer DC",
+    "manualVersion": "1.3",
+    "fileName": "claro-dreamer-dc-manual-v1.3.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLDR13LWHLT",
+    "brandSku": "C6011/124A",
+    "description": "Claro Dreamer DC - 52'' (132cm) - White (M) - Light Timber (B) - CCT LED",
+    "family": "Dreamer DC",
+    "manualVersion": "1.3",
+    "fileName": "claro-dreamer-dc-manual-v1.3.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLOR13BLWN",
+    "brandSku": "C0150/217A",
+    "description": "Claro Organic DC - 52\" (132cm) - Black (M) - Walnut (B)",
+    "family": "Organic DC",
+    "manualVersion": "0.1",
+    "fileName": "claro-organic-dc-manual-v0.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLOR13WHTK",
+    "brandSku": "C0150/118A",
+    "description": "Claro Organic DC - 52\" (132cm) - White (M) - Teak (B)",
+    "family": "Organic DC",
+    "manualVersion": "0.1",
+    "fileName": "claro-organic-dc-manual-v0.1.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGR13WH",
+    "brandSku": "C4530/101A",
+    "description": "Claro Groove DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Groove DC",
+    "manualVersion": "1.3",
+    "fileName": "claro-groove-dc-manual-v1.3.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGR13WHLT",
+    "brandSku": "C4530/124A",
+    "description": "Claro Groove DC - 52'' (132cm) - White (M) - Light Timber (B)",
+    "family": "Groove DC",
+    "manualVersion": "1.3",
+    "fileName": "claro-groove-dc-manual-v1.3.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGR13LWH",
+    "brandSku": "C4531/101A",
+    "description": "Claro Groove DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Groove DC",
+    "manualVersion": "1.3",
+    "fileName": "claro-groove-dc-manual-v1.3.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGR13LWHLT",
+    "brandSku": "C4531/124A",
+    "description": "Claro Groove DC - 52'' (132cm) - White (M) - Light Timber (B) - CCT LED",
+    "family": "Groove DC",
+    "manualVersion": "1.3",
+    "fileName": "claro-groove-dc-manual-v1.3.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGR23WH",
+    "brandSku": "C4530/101B",
+    "description": "Claro Groove v2 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Groove DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-groove-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGR23WHLT",
+    "brandSku": "C4530/124B",
+    "description": "Claro Groove v2 DC - 52'' (132cm) - White (M) - Light Timber (B)",
+    "family": "Groove DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-groove-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGR23LWH",
+    "brandSku": "C4531/101B",
+    "description": "Claro Groove v2 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Groove DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-groove-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLGR23LWHLT",
+    "brandSku": "C4531/124B",
+    "description": "Claro Groove v2 DC - 52'' (132cm) - White (M) - Light Timber (B) - CCT LED",
+    "family": "Groove DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-groove-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP13BL",
+    "brandSku": "C3300/202A",
+    "description": "Claro Whisper IP66 DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-ip66-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP13WHLT",
+    "brandSku": "C3300/124A",
+    "description": "Claro Whisper IP66 DC - 52'' (132cm) - White (M) - Light Oak (B)",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-ip66-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP13WH",
+    "brandSku": "C3300/101A",
+    "description": "Claro Whisper IP66 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-ip66-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP13LBL",
+    "brandSku": "C3301/202A",
+    "description": "Claro Whisper IP66 DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-ip66-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP13LWHLT",
+    "brandSku": "C3301/124A",
+    "description": "Claro Whisper IP66 DC - 52'' (132cm) - White (M) - Light Oak (B) - CCT LED",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-ip66-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP13LWH",
+    "brandSku": "C3301/101A",
+    "description": "Claro Whisper IP66 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-ip66-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP23BL",
+    "brandSku": "C3300/202B",
+    "description": "Claro Whisper IP66 v2 DC - 52'' (132cm) - Black (M) - Black (B)",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-whisper-ip66-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP23WHLT",
+    "brandSku": "C3300/124B",
+    "description": "Claro Whisper IP66 v2 DC - 52'' (132cm) - White (M) - Light Oak (B)",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-whisper-ip66-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP23WH",
+    "brandSku": "C3300/101B",
+    "description": "Claro Whisper IP66 v2 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-whisper-ip66-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP23LBL",
+    "brandSku": "C3301/202B",
+    "description": "Claro Whisper IP66 v2 DC - 52'' (132cm) - Black (M) - Black (B) - CCT LED",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-whisper-ip66-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP23LWHLT",
+    "brandSku": "C3301/124B",
+    "description": "Claro Whisper IP66 v2 DC - 52'' (132cm) - White (M) - Light Oak (B) - CCT LED",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-whisper-ip66-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP23LWH",
+    "brandSku": "C3301/101B",
+    "description": "Claro Whisper IP66 v2 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-whisper-ip66-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP15BL",
+    "brandSku": "C3310/202A",
+    "description": "Claro Whisper IP66 DC - 58'' (147cm) - Black (M) - Black (B)",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-ip66-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP15WHLT",
+    "brandSku": "C3310/124A",
+    "description": "Claro Whisper IP66 DC - 58'' (147cm) - White (M) - Light Oak (B)",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-ip66-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP15WH",
+    "brandSku": "C3310/101A",
+    "description": "Claro Whisper IP66 DC - 58'' (147cm) - White (M) - White (B)",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-ip66-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP15LWH",
+    "brandSku": "C3311/101A",
+    "description": "Claro Whisper IP66 DC - 58'' (147cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-whisper-ip66-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP25BL",
+    "brandSku": "C3310/202B",
+    "description": "Claro Whisper IP66 v2 DC - 58'' (147cm) - Black (M) - Black (B)",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-whisper-ip66-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP25WHLT",
+    "brandSku": "C3310/124B",
+    "description": "Claro Whisper IP66 v2 DC - 58'' (147cm) - White (M) - Light Oak (B)",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-whisper-ip66-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP25WH",
+    "brandSku": "C3310/101B",
+    "description": "Claro Whisper IP66 v2 DC - 58'' (147cm) - White (M) - White (B)",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-whisper-ip66-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro",
+    "sku": "CFCLWHIP25LWH",
+    "brandSku": "C3311/101B",
+    "description": "Claro Whisper IP66 v2 DC - 58'' (147cm) - White (M) - White (B) - CCT LED",
+    "family": "Whisper IP66 DC",
+    "manualVersion": "2.2",
+    "fileName": "claro-whisper-ip66-dc-manual-v2.2.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLFL12WH",
+    "brandSku": "C9010/101A",
+    "description": "Claro Essentials Flight DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Flight DC",
+    "manualVersion": "1.4",
+    "fileName": "claro-essentials-flight-dc-manual-v1.4.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLFL12LWH",
+    "brandSku": "C9011/101A",
+    "description": "Claro Essentials Flight DC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Flight DC",
+    "manualVersion": "1.4",
+    "fileName": "claro-essentials-flight-dc-manual-v1.4.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLFL22WH",
+    "brandSku": "C9010/101B",
+    "description": "Claro Essentials Flight v2 DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Flight DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-essentials-flight-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLFL22LWH",
+    "brandSku": "C9011/101B",
+    "description": "Claro Essentials Flight v2 DC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Flight DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-essentials-flight-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLFL13WH",
+    "brandSku": "C9000/101A",
+    "description": "Claro Essentials Flight DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Flight DC",
+    "manualVersion": "1.3",
+    "fileName": "claro-essentials-flight-dc-manual-v1.3.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLFL13LWH",
+    "brandSku": "C9001/101A",
+    "description": "Claro Essentials Flight DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Flight DC",
+    "manualVersion": "1.3",
+    "fileName": "claro-essentials-flight-dc-manual-v1.3.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLFL23WH",
+    "brandSku": "C9000/101B",
+    "description": "Claro Essentials Flight v2 DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Flight DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-essentials-flight-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLFL23LWH",
+    "brandSku": "C9001/101B",
+    "description": "Claro Essentials Flight v2 DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Flight DC",
+    "manualVersion": "2.0",
+    "fileName": "claro-essentials-flight-dc-manual-v2.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLAL13WH",
+    "brandSku": "C9110/101A",
+    "description": "Claro Essentials Allure DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Allure DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-essentials-allure-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLAL13LWH",
+    "brandSku": "C9111/101A",
+    "description": "Claro Essentials Allure DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Allure DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-essentials-allure-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLST12WH",
+    "brandSku": "C9050/101A",
+    "description": "Claro Essentials Stream DC - 48'' (122cm) - White (M) - White (B)",
+    "family": "Stream DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-essentials-stream-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLST12LWH",
+    "brandSku": "C9051/101A",
+    "description": "Claro Essentials Stream DC - 48'' (122cm) - White (M) - White (B) - CCT LED",
+    "family": "Stream DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-essentials-stream-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLST13WH",
+    "brandSku": "C9060/101A",
+    "description": "Claro Essentials Stream DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Stream DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-essentials-stream-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLST13LWH",
+    "brandSku": "C9061/101A",
+    "description": "Claro Essentials Stream DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Stream DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-essentials-stream-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP12WH",
+    "brandSku": "C9150/101A",
+    "description": "Claro Essentials Spirit DC - 44'' (112cm) - White (M) - White (B)",
+    "family": "Spirit DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP12WHLT",
+    "brandSku": "C9150/124A",
+    "description": "Claro Essentials Spirit DC - 44'' (112cm) - White (M) - Light Timber (B)",
+    "family": "Spirit DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP12LWH",
+    "brandSku": "C9151/101A",
+    "description": "Claro Essentials Spirit DC - 44'' (112cm) - White (M) - White (B) - CCT LED",
+    "family": "Spirit DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP12LWHLT",
+    "brandSku": "C9151/124A",
+    "description": "Claro Essentials Spirit DC - 44'' (112cm) - White (M) - Light Timber (B) - CCT LED",
+    "family": "Spirit DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP22WH",
+    "brandSku": "C9150/101B",
+    "description": "Claro Essentials Spirit v2 DC Low Profile - 44'' (112cm) - White (M) - White (B)",
+    "family": "Spirit DC",
+    "manualVersion": "2.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v2.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP22WHLT",
+    "brandSku": "C9150/124B",
+    "description": "Claro Essentials Spirit v2 DC Low Profile - 44'' (112cm) - White (M) - Light Timber (B)",
+    "family": "Spirit DC",
+    "manualVersion": "2.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v2.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP22LWH",
+    "brandSku": "C9151/101B",
+    "description": "Claro Essentials Spirit v2 DC Low Profile - 44'' (112cm) - White (M) - White (B) - CCT LED",
+    "family": "Spirit DC",
+    "manualVersion": "2.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v2.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP22LWHLT",
+    "brandSku": "C9151/124B",
+    "description": "Claro Essentials Spirit v2 DC Low Profile - 44'' (112cm) - White (M) - Light Timber (B) - CCT LED",
+    "family": "Spirit DC",
+    "manualVersion": "2.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v2.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP13WH",
+    "brandSku": "C9160/101A",
+    "description": "Claro Essentials Spirit DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Spirit DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP13WHLT",
+    "brandSku": "C9160/124A",
+    "description": "Claro Essentials Spirit DC - 52'' (132cm) - White (M) - Light Timber (B)",
+    "family": "Spirit DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP13LWH",
+    "brandSku": "C9161/101A",
+    "description": "Claro Essentials Spirit DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Spirit DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP13LWHLT",
+    "brandSku": "C9161/124A",
+    "description": "Claro Essentials Spirit DC - 52'' (132cm) - White (M) - Light Timber (B) - CCT LED",
+    "family": "Spirit DC",
+    "manualVersion": "1.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v1.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP23WH",
+    "brandSku": "C9160/101B",
+    "description": "Claro Essentials Spirit v2 DC Low Profile - 52'' (132cm) - White (M) - White (B)",
+    "family": "Spirit DC",
+    "manualVersion": "2.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v2.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP23WHLT",
+    "brandSku": "C9160/124B",
+    "description": "Claro Essentials Spirit v2 DC Low Profile - 52'' (132cm) - White (M) - Light Timber (B)",
+    "family": "Spirit DC",
+    "manualVersion": "2.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v2.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP23LWH",
+    "brandSku": "C9161/101B",
+    "description": "Claro Essentials Spirit v2 DC Low Profile - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Spirit DC",
+    "manualVersion": "2.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v2.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSP23LWHLT",
+    "brandSku": "C9161/124B",
+    "description": "Claro Essentials Spirit v2 DC Low Profile - 52'' (132cm) - White (M) - Light Timber (B) - CCT LED",
+    "family": "Spirit DC",
+    "manualVersion": "2.1",
+    "fileName": "claro-essentials-spirit-dc-manual-v2.1.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSPD12WH",
+    "brandSku": "C9200/101A",
+    "description": "Claro Essentials Spirit Allure DC - 44'' (112cm) - White (M) - White (B)",
+    "family": "Spirit Allure DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-essentials-spirit-allure-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSPD12WHLT",
+    "brandSku": "C9200/124A",
+    "description": "Claro Essentials Spirit Allure DC - 44'' (112cm) - White (M) - Light Timber (B)",
+    "family": "Spirit Allure DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-essentials-spirit-allure-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSPD12LWH",
+    "brandSku": "C9201/101A",
+    "description": "Claro Essentials Spirit Allure DC - 44'' (112cm) - White (M) - White (B) - CCT LED",
+    "family": "Spirit Allure DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-essentials-spirit-allure-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSPD12LWHLT",
+    "brandSku": "C9201/124A",
+    "description": "Claro Essentials Spirit Allure DC - 44'' (112cm) - White (M) - Light Timber (B) - CCT LED",
+    "family": "Spirit Allure DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-essentials-spirit-allure-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSPD13WH",
+    "brandSku": "C9210/101A",
+    "description": "Claro Essentials Spirit Allure DC - 52'' (132cm) - White (M) - White (B)",
+    "family": "Spirit Allure DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-essentials-spirit-allure-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSPD13WHLT",
+    "brandSku": "C9210/124A",
+    "description": "Claro Essentials Spirit Allure DC - 52'' (132cm) - White (M) - Light Timber (B)",
+    "family": "Spirit Allure DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-essentials-spirit-allure-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSPD13LWH",
+    "brandSku": "C9211/101A",
+    "description": "Claro Essentials Spirit Allure DC - 52'' (132cm) - White (M) - White (B) - CCT LED",
+    "family": "Spirit Allure DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-essentials-spirit-allure-dc-manual-v1.0.pdf"
+  },
+  {
+    "brand": "Claro Essentials",
+    "sku": "CFCLSPD13LWHLT",
+    "brandSku": "C9211/124A",
+    "description": "Claro Essentials Spirit Allure DC - 52'' (132cm) - White (M) - Light Timber (B) - CCT LED",
+    "family": "Spirit Allure DC",
+    "manualVersion": "1.0",
+    "fileName": "claro-essentials-spirit-allure-dc-manual-v1.0.pdf"
+  }
+]
